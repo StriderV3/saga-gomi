@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f8f6">
+<meta name="referrer" content="no-referrer">
+<title>佐賀市 ごみカレンダー｜A地区・令和8年度</title>
+<style>
+
+:root{--ink:#173e38;--muted:#59706e;--green:#007a60;--deep:#005c49;--line:#dbe6e2;--tint:#e5f5ef;--surface:#f5f8f6;--color:var(--green);--soft:var(--tint);color:var(--ink);background:var(--surface);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,fieldset{margin:0}
+[hidden]{display:none!important}
+h1,h2,h3,button,strong,b,summary{font-weight:700}
+h2,h3{line-height:1.45;letter-spacing:.02em}
+h2{display:flex;align-items:center;gap:10px;font-size:21px}
+h2 .i{color:var(--green);width:24px;height:24px}
+h3{font-size:17px}
+small,.footnote{font-size:13px;color:var(--muted)}
+a{color:var(--green);text-underline-offset:3px;font-weight:600}
+a[href^="tel:"]{white-space:nowrap;font-variant-numeric:tabular-nums}
+a[href^="https:"]::after{content:' ↗';font-size:12px}
+input,button,select{font:inherit;color:inherit;min-width:0}
+button,select,summary,input[type=date],input[type=checkbox]{cursor:pointer}
+button,.picker{border:1px solid var(--line);background:white;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;padding:0 14px;gap:7px;font-size:14px;min-height:40px;white-space:nowrap;line-height:1.4}
+button{transition:background-color .15s,border-color .15s,box-shadow .15s}
+:focus-visible,.picker:focus-within,.monthSelect:focus-within,.searchbox:focus-within{outline:3px solid #0e887a;outline-offset:3px}
+button:hover:not(:disabled),.picker:hover{border-color:#86b5a5;background:#f6fbf9}
+button:disabled{cursor:default;opacity:.45}
+.primary{background:var(--green);border-color:var(--green);color:white}
+.primary:hover:not(:disabled){background:var(--deep)}
+.square{width:39px;min-height:39px;padding:0}
+.link,.detailLink,article a{display:inline-flex;align-items:center;gap:4px;border:0;padding:0;background:none;color:var(--green);text-decoration:none;font-size:14px;min-height:30px}
+.link:hover,.detailLink:hover,article a:hover{text-decoration:underline}
+.defs,.visually{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.i{width:20px;height:20px;display:inline-block;vertical-align:middle;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}
+.i.sm{width:16px;height:16px}
+.flip{transform:rotate(180deg)}
+.burn{--color:#bc3354;--soft:#ffebef;--spot:#ea6582}
+.hard{--color:#147448;--soft:#e3f6e9;--spot:#40a972}
+.pet{--color:#a55009;--soft:#fff0d9;--spot:#ed942e}
+.rec{--color:#2b5fa7;--soft:#e7f0ff;--spot:#588bd6}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar{height:76px}
+nav,.brand,nav a,.tools,.dateLine,.period,.time,.heroName,.nextTop,.nextDate,.rule,.monthSelect,.searchbox,.chips,.legend{display:flex;align-items:center}
+nav{gap:5px}
+.brand,nav a{color:inherit;text-decoration:none;font-weight:700}
+.brand{gap:11px;white-space:nowrap}
+.logo{display:grid;place-items:center;background:var(--green);color:white;width:40px;height:40px;border-radius:13px 13px 13px 3px}
+.logo .i{width:27px;height:27px}
+h1{font-size:21px;letter-spacing:.015em}
+.brand b{font-size:14px;color:var(--deep);background:var(--tint);padding:3px 10px;border-radius:7px}
+nav a{padding:11px 15px;gap:7px;font-size:14px;border-radius:10px;color:#435f58}
+nav a[aria-current],nav a:hover{background:var(--tint);color:var(--deep)}
+section,details{scroll-margin-top:94px}
+.tools{gap:9px}
+.period{font-size:15px;gap:13px;font-weight:700}
+.period span{border-left:1px solid #c1d0ca;padding-left:13px;line-height:1.1;color:var(--muted);font-size:14px;font-weight:500}
+.topLine{margin:21px 0 14px}
+.picker,.monthSelect{position:relative;font-weight:600}
+.picker{min-height:37px;font-size:13px}
+.picker .i:first-child{width:17px;color:var(--green)}
+.picker input,.monthSelect select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;appearance:none}
+.picker input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;cursor:pointer}
+.hero{position:relative;isolation:isolate;min-height:234px;border:1px solid #c4e8db;background:linear-gradient(106deg,#dcf6ea 5%,#e0f6f3 54%,#cceee2);border-radius:23px;overflow:hidden;display:flex;align-items:center;justify-content:space-between;padding:22px 2.3% 22px 3.5%;gap:12px}
+.land{position:absolute;height:100%;width:49%;bottom:0;left:29%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 18%,#000 79%,transparent)}
+.today,.tomorrow{position:relative}
+.today{max-width:43%}
+.tomorrow{width:30%;border:1px solid #fff9;border-radius:17px;padding:19px 24px 14px;background:#ffffffec;box-shadow:0 3px 12px #116a5410}
+.dateLine{gap:12px;font-size:18px;font-weight:700;line-height:1.4}
+.dateLine strong{background:var(--deep);color:white;border-radius:18px;padding:5px 16px;font-size:15px}
+.heroName{gap:10px;font-size:clamp(28px,2.8vw,36px);font-weight:800;color:var(--color);line-height:1.35;letter-spacing:.01em;margin:15px 0 8px}
+.heroName .i{width:1.09em;height:1.09em;stroke-width:1.9}
+.time{font-size:16px;font-weight:600;gap:8px}
+.time .i{width:18px;height:18px}
+.detailLink{margin-top:13px;min-height:30px;color:var(--deep)}
+.tomorrow .dateLine{font-size:16px;gap:9px}
+.tomorrow .dateLine strong{color:var(--deep);background:var(--tint);font-size:14px;padding:4px 13px}
+.tomorrow .heroName{font-size:clamp(20px,2vw,26px);margin:12px 0 5px;gap:7px}
+.tomorrow .time{font-size:14px}
+.tomorrow .detailLink{margin-top:8px;font-size:13px}
+.warning,.caution,.callout{border-radius:12px;padding:13px 17px;margin:13px 0 0;background:#fff1d9;color:#79440c}
+.warning{display:flex;align-items:center;gap:12px;font-size:14px;border:1px solid #f7d8ac}
+.warning a,.warning b{flex-shrink:0}
+.callout{background:var(--tint);color:var(--ink)}
+.subhead{margin:23px 0 12px}
+.subhead h2{font-size:18px}
+.nextgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.next,.panel,details{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 2px 5px #284c401f}
+.next{display:flex;flex-direction:column;align-items:stretch;gap:10px;padding:17px 19px 14px;text-align:left}
+.next:disabled{opacity:1}
+.next:hover:not(:disabled){border-color:var(--spot);background:white;box-shadow:0 3px 12px #273b3414}
+.nextTop{gap:10px;font-size:16px;color:var(--color)}
+.disc{border-radius:12px;background:var(--soft);width:38px;height:38px;display:grid;place-items:center}
+.disc .i{width:24px;height:24px}
+.nextDate{font-size:15px;line-height:1.15;min-height:34px}
+.nextDate strong{font-size:29px;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.nextDate em{margin-left:auto;border-radius:20px;background:var(--soft);color:var(--color);font-size:13px;font-style:normal;padding:6px 11px}
+.rule{justify-content:space-between;font-size:13px;font-weight:500;color:var(--muted)}
+.block{margin-top:35px}
+.block>.row{margin-bottom:15px}
+.panel{padding:24px}
+.months{gap:7px}
+.monthSelect{gap:4px;min-height:38px;font-size:20px;padding:0 4px}
+.monthSelect .i{color:var(--muted)}
+#thisMonth{margin-left:5px;min-height:36px;font-size:13px;padding:0 11px}
+.chips{gap:7px;flex-wrap:wrap}
+.chips button{font-size:13px;border-radius:22px;padding:0 12px;min-height:35px;gap:6px}
+.chips button[aria-pressed=true]{background:var(--color);border-color:var(--color);color:white}
+.dot{width:9px;height:9px;background:var(--spot);border-radius:50%}
+[aria-pressed=true] .dot{background:white}
+.calControls{flex-wrap:wrap;margin-bottom:20px}
+#grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--line);border-radius:13px;overflow:hidden;gap:1px;background:var(--line)}
+.dow{text-align:center;background:#f1f6f4;color:#48615a;padding:7px;font-weight:700;font-size:14px}
+#grid>:nth-child(7n+1){color:#ba394b}
+#grid>:nth-child(7n){color:#286ca4}
+.day,.blank{border-radius:0;border:none;background:white;min-height:86px}
+.blank{background:#fafcfb}
+.day{position:relative;display:flex;justify-content:flex-start;align-items:flex-start;padding:9px 9px 7px;gap:4px;flex-direction:column;font-size:16px}
+.day:hover:not(:disabled),.day:focus-visible{background:#f1f9f6;box-shadow:inset 0 0 0 2px #77b9a4;outline:0}
+.day.active{background:#f0fbf6;box-shadow:inset 0 0 0 2px var(--green)}
+.num{display:grid;place-items:center;height:27px;min-width:27px;border-radius:20px}
+.active .num{background:var(--green);color:white}
+.day small{position:absolute;left:43px;top:14px;font-size:12px;color:var(--green)}
+.mark{position:absolute;top:10px;right:10px;color:#ae530c;font-size:15px}
+.badge,.kind{border-radius:6px;background:var(--soft);color:var(--color);font-size:13px;font-weight:700;padding:5px 3px;line-height:1.45}
+.badge{margin-top:auto;width:100%;white-space:normal}
+.special{background:#fff0e2;color:#a2420b}
+.mini,#printed{display:none}
+.legend{gap:12px;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:13px}
+.legend b,#monthNote{color:#9b460a}
+#monthNote:not(:empty){margin-top:8px;font-size:14px;font-weight:600}
+
+.searchbox,input[type=search],input[type=number],select{border:1px solid #b8cec6;background:white;width:100%;border-radius:10px;padding:10px 12px;line-height:1.5}
+.searchbox{gap:7px;padding:0 14px;min-height:54px;color:var(--green)}
+#query{border:0;outline:0;color:var(--ink);padding-inline:4px}
+#query::-webkit-search-cancel-button{display:none}
+#erase{border:0}
+#categories{margin:17px 0 24px}
+.find .row{min-height:32px}
+#results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}
+article{padding:18px;border-radius:13px;border:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start}
+.kind{display:inline-block;padding:4px 10px}
+.kind.no{--soft:#f9ecdf;--color:#8b4716}
+.kind.pc,.kind.big{--soft:#f1edff;--color:#55478e}
+article h3{font-size:18px;margin:12px 0 5px}
+article strong{font-size:14px}
+.bagPrice{font-size:12px;word-break:keep-all;line-height:1.6;margin-top:3px}
+article p{font-size:14px;margin:7px 0 15px;color:#455f57}
+article>div{width:100%;margin-top:auto;display:flex;align-items:center;gap:6px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:7px}
+article a{margin-left:auto}
+#more{display:flex;margin:20px auto 0}
+.noResult{grid-column:1/-1;font-size:15px}
+.guides{display:grid;gap:10px}
+details{border-radius:13px;box-shadow:0 1px 3px #153d3509}
+summary{list-style:none;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;line-height:1.5}
+summary:hover,details[open] summary{color:var(--green)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";border:solid var(--green);width:9px;height:9px;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 5px 0;flex-shrink:0}
+details[open] summary:after{transform:rotate(225deg);margin-top:3px}
+details>div{border-top:1px solid var(--line);padding:20px 24px 24px;font-size:15px;line-height:1.85}
+details h3{margin:20px 0 7px}
+details h3:first-child,details>div>p:first-child{margin-top:0}
+details p,dialog p{margin-top:10px}
+ul,ol{padding-left:1.5em;margin:8px 0}
+li+li{margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:15px 0;text-align:left}
+td,th{padding:9px 12px;border:1px solid #d5e3de}
+thead{background:#f2f6f4}
+caption{font-weight:bold;text-align:left;margin-bottom:8px}
+tbody th{color:var(--color);background:var(--soft)}
+.tool,.locations>div{padding:20px;background:#f3f8f6;border-radius:12px;margin-top:16px}
+.tool label,dialog label{font-weight:600;font-size:14px;display:block}
+.tool label select,.tool label input,dialog label select{margin-top:5px;font-size:16px}
+.tool p{font-size:14px;color:#4d665f}
+.tool .tools,.calc{margin-top:14px}
+#quiz .primary,#quiz button:not(.link){min-width:90px}
+.locations,.districtForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#district>div{padding:11px 0;border-top:1px solid var(--line);margin-top:10px}
+#district b{display:inline-flex;gap:10px;align-items:center;color:var(--deep);min-width:235px}
+.calc{justify-content:flex-start;align-items:flex-end;gap:22px}
+.calc label{max-width:220px}
+output{font-size:22px;color:var(--deep);font-weight:700}
+dialog{padding:26px;border:0;border-radius:20px;width:min(510px,94vw);max-height:90dvh;color:var(--ink);box-shadow:0 12px 80px #14362d40;font-size:15px;overscroll-behavior:contain}
+dialog::backdrop{background:#0d342d6b}
+body:has(dialog[open]){overflow:hidden}
+dialog .heroName{font-size:24px}
+fieldset{padding:0;border:0;margin:18px 0}
+legend{font-weight:600;font-size:14px;padding:0;margin-bottom:6px}
+#options{display:grid;gap:6px}
+#options label{display:flex;align-items:center;gap:9px;border-radius:10px;border:1px solid var(--line);padding:9px;cursor:pointer}
+#options label:has(:checked){background:var(--soft);color:var(--color);border-color:transparent}
+#options input{width:19px;height:19px;accent-color:var(--color)}
+#download{width:100%;margin-top:20px;min-height:46px}
+footer{font-size:13px;color:var(--muted);padding:32px 0 42px}
+footer a{white-space:nowrap}
+@media(max-width:1080px){
+ .wrap{width:94%}.next{padding:14px}.nextgrid{gap:10px}
+ .nextTop{font-size:15px;gap:7px}.disc{width:32px;height:32px}
+ .nextDate strong{font-size:25px}.nextDate em{font-size:12px;padding:5px 8px}
+ .calControls{gap:16px}.panel{padding:18px}
+ .day{padding:7px 5px;min-height:78px}.badge{font-size:12px}
+ .tomorrow{width:32%;padding:17px}.tomorrow .dateLine{font-size:15px}
+ .land{left:28%;width:47%;height:auto}
+ nav a{padding-inline:10px}h1{font-size:19px}
+ #results{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:880px){
+ .bar{height:64px}.logo{height:34px;width:34px}.logo .i{width:23px;height:23px}
+ .brand{gap:8px}nav a{font-size:13px;padding:9px 7px}.bar nav .i{display:none}
+ .hero{min-height:208px;padding:16px 2.5%}.dateLine{font-size:16px;gap:8px}
+ .heroName{font-size:25px;gap:6px}.tomorrow .heroName{font-size:19px}
+ .tomorrow{padding:14px;width:33%}.tomorrow .dateLine{gap:5px;font-size:14px}.tomorrow .dateLine strong{padding:3px 10px}
+ .time{font-size:14px;gap:5px}.today{max-width:41%}
+ .land{width:43%;left:31%}
+ .nextgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .next{gap:6px}.nextTop{font-size:16px}
+ .hero .detailLink{margin-top:8px}
+ .day .long{display:none}.day .mini{display:inline}
+ .day small{display:none}.hint{display:none}
+ .calControls{gap:12px}.day{min-height:72px}
+ .chip{font-size:12px}.chips{gap:6px}.chips button{font-size:12px;padding:0 10px}
+ .nextDate strong{font-size:25px}
+ .locations{grid-template-columns:1fr;gap:0}
+}
+@media(max-width:740px){
+ :root{font-size:15px}
+ .wrap{width:calc(100% - 30px)}
+ header{position:static}.bar{height:62px;justify-content:center}
+ .bar nav{position:fixed;bottom:0;left:0;right:0;z-index:10;background:white;box-shadow:0 -2px 16px #20433912;padding:6px 6px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--line);gap:3px}
+ .bar nav a{flex:1;justify-content:center;flex-direction:column;gap:3px;padding:6px 0;font-size:11px;line-height:1.35;white-space:nowrap}
+ .bar nav .i{display:block;width:21px;height:21px}
+ body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+ section,details{scroll-margin-top:12px}
+ h1{font-size:18px}.brand b{font-size:13px}
+ h2{font-size:18px;gap:6px}h2 .i{width:21px;height:21px}
+ small{font-size:11px}
+ .topLine{margin:12px 0}.period{font-size:14px}.period span{display:none}
+ .picker,#resetDate{font-size:12px;min-height:36px;padding:0 10px;gap:5px}
+ .tools{gap:6px}
+ .hero{display:block;min-height:0;padding:0 12px 12px;border-radius:18px}
+ .hero .today{padding:18px 0 10px 6px;max-width:none;min-height:171px}
+ .land{width:49%;left:auto;right:-6%;height:auto;top:0;bottom:auto;mask-image:linear-gradient(90deg,transparent,#000 19%);max-height:175px}
+ .today .heroName{font-size:24px;gap:6px;margin:14px 0 6px}
+ .dateLine{font-size:15px}.dateLine strong{font-size:13px;padding:4px 12px}
+ .tomorrow{display:grid;grid-template-columns:1fr auto;align-items:center;padding:12px 13px;border-radius:13px;width:100%;gap:6px}
+ .tomorrow .dateLine{grid-column:1/-1;font-size:14px;gap:7px}
+ .tomorrow .dateLine strong{font-size:12px;padding:3px 9px}
+ .tomorrow .heroName{margin:0;font-size:18px}.tomorrow .heroName .i{width:21px;height:21px}
+ .tomorrow .detailLink{position:absolute;right:12px;top:8px;font-size:12px;margin:0}
+ .tomorrow .time{font-size:12px;justify-content:flex-end}.tomorrow .time .i{display:none}
+ .time{font-size:13px}.time .i{width:16px;height:16px}
+ .detailLink{font-size:13px}
+ .subhead{margin:20px 0 10px}.subhead h2{font-size:16px}.subhead small{text-align:right}
+ .nextgrid{gap:9px}.next{border-radius:14px;gap:6px;padding:12px}
+ .nextTop{font-size:14px;gap:6px}.disc{height:29px;width:29px;border-radius:9px}.disc .i{width:19px;height:19px}
+ .nextDate{font-size:12px;min-height:28px}.nextDate strong{font-size:23px}.nextDate em{font-size:11px;padding:4px 7px}
+ .rule{font-size:12px}.warning{align-items:flex-start;font-size:12px;gap:5px;flex-wrap:wrap;padding:9px 12px}
+ .block{margin-top:26px}.block>.row{margin-bottom:12px}
+ .calHead{gap:5px;flex-wrap:wrap}.calHead button{padding:0 10px;font-size:12px;min-height:36px;gap:4px}
+ .calHead button .i{width:16px;height:16px}
+ .panel{padding:14px;border-radius:15px}.calBody{padding:12px}
+ .months{width:100%;gap:5px}.monthSelect{font-size:17px;padding:0 3px}
+ .square{width:36px;min-height:36px}
+ #thisMonth{margin-left:auto;font-size:12px;padding:0 9px}
+ .calControls{margin-bottom:12px}
+ #grid{border-radius:9px}.day,.blank{min-height:62px;padding:4px 2px}.num{min-width:23px;height:23px;font-size:14px}
+ .badge{font-size:11px;padding:4px 0}.mark{top:6px;right:3px;font-size:12px}
+ .special{font-size:10px}.dow{padding:5px;font-size:12px}
+ .legend{margin-top:9px;font-size:12px}
+ #categories{margin:12px 0 14px}.searchbox{padding:0 9px;min-height:48px}#query{font-size:16px}
+ #results{grid-template-columns:1fr;gap:10px}article{padding:14px}
+ article h3{font-size:17px}
+ .searchbox input::placeholder{font-size:13px}
+ summary{font-size:14px;padding:15px 14px}
+ details>div{padding:14px;font-size:14px}details h3{font-size:16px}
+ .tool,.locations>div{padding:12px}.tool p{font-size:13px}.districtForm{grid-template-columns:1fr}
+ .calc{gap:10px;flex-wrap:wrap}.calc label{max-width:150px}output{font-size:18px}
+ th,td{padding:7px 4px;font-size:12px}.caution,.callout{padding:12px}
+ #district b{display:flex}
+ footer{display:block;font-size:12px;line-height:1.7}
+ footer p{margin-bottom:8px}
+ dialog{padding:18px}
+}
+@media(max-width:540px){
+ .land{width:59%;right:-13%;top:41px}
+ .hero .today{min-height:176px}
+ .today .heroName{font-size:clamp(18px,5.35vw,24px);letter-spacing:-.025em}
+ .today .time{max-width:61%;font-size:12px}
+ .calHead h2{font-size:16px}.calHead h2 .i{display:none}
+ #printMonth .i{display:none}
+ .calHead button{padding:0 8px}
+ .nextTop{font-size:clamp(12px,3.47vw,15px)}
+ .tomorrow .heroName{font-size:clamp(15px,4.3vw,19px)}
+ .next{padding:11px 10px}
+ .badge{font-size:10px}.special{font-size:9px}
+ .tomorrow .time{max-width:117px}
+}
+@media(max-width:370px){
+ .wrap{width:calc(100% - 20px)}.nextTop{font-size:11px;gap:4px}
+ .next{padding:10px 8px}.nextDate strong{font-size:20px}.nextDate em{font-size:10px;padding:4px}
+ .tomorrow .time{font-size:11px}.tomorrow{padding:11px 8px}
+ .monthSelect{font-size:16px}.calBody{padding:9px}
+ .calHead .primary .i{display:none}.calHead h2{font-size:15px}
+ .bar h1{font-size:16px}.period{font-size:12px}
+ .mark{right:1px;font-size:10px}
+}
+.land{mask-image:linear-gradient(90deg,transparent 9%,#000 24%,#000 74%,transparent 91%)}
+@media(max-width:880px){.land{mask-image:linear-gradient(90deg,transparent,#000 20%,#000 76%,transparent)}}
+@media(max-width:740px){
+ .land{mask-image:linear-gradient(90deg,transparent,#000 20%),linear-gradient(0deg,transparent,#000 14%);mask-composite:intersect}
+ .today .time{letter-spacing:-.025em}
+ .badge.rec{line-height:1.2;padding:2px 0}
+}
+@media(max-width:540px){
+ .land{width:64%;right:-14%;top:34px}
+ .today .time{max-width:65%}
+}
+@page{size:A4 landscape;margin:10mm}
+@media print{
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body,:root{background:white;padding:0;color:#142e27}
+ header,footer,#top,#dictionary,#guide,.calHead,.calControls,.hint,dialog,.day small{display:none!important}
+ .wrap{width:100%;max-width:none}#calendar{margin:0}
+ #printed{display:block;font-size:17pt;font-weight:bold;margin-bottom:4mm}
+ .calBody{box-shadow:none;padding:0;border:none;break-inside:avoid}
+ #grid{border-color:#758a82;background:#758a82}
+ .day,.blank{height:23mm;min-height:0;padding:2mm;border-radius:0}
+ .day.active{box-shadow:none;background:white}.active .num{color:inherit;background:none}
+ .day .long{display:inline}.day .mini{display:none}.day .badge{font-size:10pt}
+ .legend,#monthNote:not(:empty){font-size:10pt;margin-top:2mm}
+}
+
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<defs>
+ <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M7.5 14h1m3 0h1m3 0h1m-9 3.5h1m3 0h1"/></symbol>
+ <symbol id="home" viewBox="0 0 24 24"><path d="M2 11 12 3l10 8m-17-2v10a2 2 0 0 0 2 2h3v-7h4v7h3a2 2 0 0 0 2-2V9"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v15q6-2 10 1 4-3 10-1V5q-6-2-10 1v15"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+ <symbol id="add" viewBox="0 0 24 24"><path d="M11 21H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v3M7 3v4m10-4v4M3 10h18m-3 4v8m-4-4h8"/></symbol>
+ <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H3V9h18v9h-3M17.5 12h.5"/><path d="M6 15h12v6H6z"/></symbol>
+ <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+ <symbol id="flame" viewBox="0 0 24 24"><path d="M12 22c-5.6 0-9-4.5-8-9.6.4-1.8 1.4-3.4 3-5.1.2 2 1.2 3 1.8 3.4C12 8 12 4 11.5 2c4.8 2.7 5.4 6.1 5.6 8.6l1.8-2.1c3.9 6.9.5 13.5-6.9 13.5Z" fill="currentColor" fill-opacity=".09"/><path d="M9 21c-1.7-4 2.4-5.2 3.1-8.1 2.8 2.7 4.1 5.3 2.7 8"/></symbol>
+ <symbol id="pan" viewBox="0 0 24 24"><ellipse cx="8.9" cy="14" rx="7.2" ry="4.3" transform="rotate(20 8.9 14)" fill="currentColor" fill-opacity=".09"/><path d="M2.2 11.6.9 15.2c-1.3 5 11.5 9 13.5 4.3l1.2-3.2m-1.2-4.4 5-8.5c1.3-2.1 4.7.1 3 2.1l-6.8 8.1"/></symbol>
+ <symbol id="bottle" viewBox="0 0 24 24"><path d="M9.5 2h5v3h-5zm.5 3v2c0 1-3 2-3 4v9q0 2 2 2h6q2 0 2-2v-9c0-2-3-3-3-4V5M7 12h10M7 17h10" fill="currentColor" fill-opacity=".09"/></symbol>
+ <symbol id="paper" viewBox="0 0 24 24"><path d="M3 4h14v14q0 3 2 3H6q-3 0-3-3zM17 8h4v10q0 3-2 3M7 9h6m-6 4h6m-6 4h3" fill="currentColor" fill-opacity=".09"/></symbol>
+ <symbol id="leaf" viewBox="0 0 24 24"><path d="M5.5 17.5C-1 6 13 6 21 3c1 11-4 19-15.5 14.5ZM3 21l12-11"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><path d="M2 16h20M6 16a6 6 0 0 1 12 0M12 3v3M3 7l2 2m16-2-2 2M5 20h14"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+</defs>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#top"><span class="logo"><svg class="i"><use href="#leaf"/></svg></span><h1>佐賀市 ごみカレンダー</h1><b>A地区</b></a>
+  <nav aria-label="メインメニュー">
+   <a href="#top" aria-current="location"><svg class="i"><use href="#home"/></svg>ホーム</a>
+   <a href="#calendar"><svg class="i"><use href="#cal"/></svg>カレンダー</a>
+   <a href="#dictionary"><svg class="i"><use href="#search"/></svg>分別検索</a>
+   <a href="#guide"><svg class="i"><use href="#book"/></svg>出し方ガイド</a>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>表示するにはブラウザでJavaScriptを有効にしてください。</noscript>
+ <section id="top">
+  <div class="row topLine">
+   <div class="period">令和8年度 <span>2026年4月 〜 2027年3月</span></div>
+   <div class="tools">
+    <button id="resetDate" hidden>今日に戻る</button>
+    <label class="picker"><svg class="i"><use href="#cal"/></svg><span id="baseText">日付を変更</span><svg class="i sm"><use href="#down"/></svg><input id="baseDate" type="date" min="2026-04-01" max="2027-03-31" aria-label="基準日を変更"></label>
+   </div>
+  </div>
+  <div class="hero">
+
+<svg class="land" viewBox="0 0 500 250" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+     <g id="tree"><path d="M-13 0Q-22-2-18-17Q-17-24-13-26Q-9-51 1-50Q12-50 14-29Q23-20 18-8Q16 1-13 0" fill="#55b286"/><path d="M0 8v-39M0-14l9-9M0-20l-6-6" stroke="#27816b" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+     <g id="house"><rect x="0" y="-22" width="42" height="23" rx="1" fill="#fff9e7"/><path d="M-6-22 12-38H34L48-22Z" fill="#70b697"/><path d="M6-16h8v10H6zm17 0h11V1H23z" fill="#88c7ba"/></g>
+     <g id="wheel"><circle r="17" fill="#173d45"/><circle r="9" fill="#c8ddd6"/><circle r="4" fill="#658982"/></g>
+     <g id="air"><path d="M-7 32l3 10h8l3-10" fill="none" stroke="#876748" stroke-width="1.5"/><path d="M-5 40H5L4 47h-8Z" fill="#ad7753"/><path d="M-7 34C-14 23-29 9-29-7a29 29 0 0 1 58 0c0 16-15 30-22 41z" fill="currentColor"/><path d="M-5 34C-26 0-18-35 0-36 18-35 26 0 5 34Z" fill="#fff6db"/><path d="M-2 34C-8 5-7-32 0-36 7-32 8 5 2 34Z" fill="currentColor"/></g>
+    </defs>
+    <circle cx="304" cy="84" r="46" fill="#ffe29b"/>
+    <path d="M15 82q0-12 17-12 6-24 28-22 13 1 19 16 22-3 22 18zm340 18q1-9 14-10 2-17 19-19 15 0 19 15 16-3 19 14zm-154-62q0-9 10-9 10-20 24-3 19-3 20 12" fill="#fff" opacity=".9"/>
+    <g stroke="#417f74" stroke-width="2.4" fill="none" stroke-linecap="round"><path d="M184 77q6-2 11 4 2-7 9-8m7-15q4-2 8 3 1-5 7-6m126-12q5 0 9 4 2-5 8-6"/></g>
+    <use href="#air" color="#ff906d" transform="translate(129 61) scale(.93)"/>
+    <use href="#air" color="#49b6ad" transform="translate(53 118) scale(.48)"/>
+    <path d="M0 161Q30 158 84 135L145 104Q172 92 201 114L238 140 304 116Q331 99 366 124L393 141 471 116 500 139V229H0" fill="#addcd2"/>
+    <path d="M0 169Q40 145 133 160T292 137Q338 113 400 160L500 136V222H0" fill="#8fceae"/>
+    <path d="M0 182Q103 145 260 182T500 156V238H0" fill="#bee5ae"/>
+    <use href="#house" transform="translate(34 188) scale(.8)"/><use href="#house" transform="translate(86 178) scale(.64)"/><use href="#house" transform="translate(345 174) scale(.93)"/>
+    <use href="#tree" transform="translate(78 189) scale(.8)"/><use href="#tree" transform="translate(395 184) scale(1.1)"/><use href="#tree" transform="translate(415 186) scale(.7)"/>
+    <path d="M0 205Q72 165 219 191T500 172V260H0" fill="#93d39d"/>
+    <path d="M0 212Q173 184 350 201L500 203V232Q244 211 0 242Z" fill="#fbf4ce"/>
+    <path d="M21 226l33-4m28-3 28-2m275-6 26 1m32 1 30 2" fill="none" stroke="white" stroke-width="4"/>
+    <use href="#tree" transform="translate(110 199) scale(1.25)"/>
+    <g transform="translate(139 103)">
+     <ellipse cx="104" cy="108" rx="117" ry="6.5" fill="#235d50" opacity=".15"/>
+     <path d="M16 59h173l12 36H15Z" fill="#215454"/>
+     <path d="M5 5Q7 0 14 0H119q8 0 8 10v71L3 80l-9-36Z" fill="#15886c"/>
+     <path d="M29 2h91q5 0 5 5v61H12Z" fill="#28ae7f"/>
+     <path d="M3 9-9 50l4 22H7L23 6Z" fill="#0e715d"/>
+     <path d="M24 9h89" stroke="#68d3a0" stroke-width="5" stroke-linecap="round"/>
+     <path d="M8 62h119v7H6Z" fill="#ecf7da"/>
+     <path d="M133 27q0-9 8-9h35q11 0 15 9l13 29q3 5 3 13v21h-74Z" fill="#fffdf0"/>
+     <path d="M132 68h75v23h-75Z" fill="#2caf81"/>
+     <path d="M144 31q0-4 4-4h27q6 0 8 6l10 22h-49Z" fill="#276471"/>
+     <path d="M150 31h24l-21 20h-3Zm30 6 6 14h-20Z" fill="#74b9c2"/>
+     <path d="M144 61h8m46-14h7v11" stroke="#2c5f60" stroke-width="4" fill="none" stroke-linecap="round"/>
+     <rect x="195" y="71" width="12" height="9" rx="2" fill="#ffda67"/>
+     <rect x="189" y="85" width="22" height="9" rx="3" fill="#386470"/>
+     <rect x="-7" y="74" width="8" height="12" rx="2" fill="#fc9265"/>
+     <circle cx="72" cy="36" r="20" fill="#effce8"/>
+     <path d="M61 45q-7-18 23-21 1 25-21 21Z" fill="#11a373"/><path d="m59 48 16-15" stroke="#effce8" stroke-width="2.5" stroke-linecap="round"/>
+     <use href="#wheel" x="40" y="92"/><use href="#wheel" x="163" y="92"/>
+    </g>
+    <path d="M79 247q-28-6-30-16 8-5 20 4-9-20 3-24 12 2 13 23 9-19 18-12 3 12-18 25M353 250q-19-9-16-17 10-2 16 7-3-16 5-18 10 2 6 18 9-12 17-7 1 7-16 17" fill="#39a67a"/>
+    <g fill="#fff8c4"><circle cx="115" cy="235" r="3.8"/><circle cx="130" cy="231" r="3"/><circle cx="310" cy="233" r="3"/><circle cx="318" cy="240" r="3.5"/></g>
+   </svg>
+
+<h2 class="visually">今日と明日の収集</h2>
+   <div class="today" id="now"></div>
+   <div class="tomorrow" id="tomorrow"></div>
+  </div>
+  <div id="warnings" aria-live="polite"></div>
+  <div class="row subhead"><h2>次の収集日</h2><small id="reference"></small></div>
+  <div class="nextgrid" id="next"></div>
+ </section>
+ <section id="calendar" class="block">
+  <div class="row calHead">
+   <h2><svg class="i"><use href="#cal"/></svg>収集カレンダー</h2>
+   <div class="tools">
+    <button id="printMonth"><svg class="i"><use href="#print"/></svg>印刷</button>
+    <button class="primary" id="exportOpen"><svg class="i"><use href="#add"/></svg>カレンダーに登録</button>
+   </div>
+  </div>
+  <div class="panel calBody">
+   <div class="row calControls">
+    <div class="tools months">
+     <button class="square" id="prev" aria-label="前の月"><svg class="i flip"><use href="#right"/></svg></button>
+     <label class="monthSelect"><strong id="monthTitle"></strong><svg class="i sm"><use href="#down"/></svg><select aria-label="表示月" id="month"></select></label>
+     <button class="square" id="after" aria-label="次の月"><svg class="i"><use href="#right"/></svg></button>
+     <button id="thisMonth">今月へ戻る</button>
+    </div>
+    <div class="chips" id="filters" role="group" aria-label="収集区分"></div>
+   </div>
+   <div id="printed"></div>
+   <div id="grid"></div>
+   <div class="legend"><span><b>※</b> 土曜・祝日・年末の<strong>直接搬入は要予約</strong></span><span class="hint">日付を選ぶと出し方を確認できます</span></div>
+   <div id="monthNote"></div>
+  </div>
+ </section>
+ <section id="dictionary" class="block">
+  <div class="row"><h2><svg class="i"><use href="#search"/></svg>分別検索</h2><small id="total"></small></div>
+  <div class="panel find">
+   <div class="searchbox"><svg class="i"><use href="#search"/></svg><input type="search" id="query" aria-label="品名・読み・別名を検索" placeholder="品名で検索（例：だんぼーる、電池）" autocomplete="off"><button class="square" id="erase" aria-label="検索をクリア" hidden><svg class="i"><use href="#close"/></svg></button></div>
+   <div class="chips" id="categories" role="group" aria-label="分別カテゴリ"></div>
+   <div class="row"><strong id="hit" aria-live="polite"></strong><button class="link" id="clear">絞り込みを解除</button></div>
+   <div id="results"></div>
+   <button id="more">さらに表示</button>
+  </div>
+ </section>
+ <section id="guide" class="block">
+  <div class="row"><h2><svg class="i"><use href="#book"/></svg>出し方・手続きガイド</h2><small>家庭ごみ専用</small></div>
+  <div class="guides">
+
+<details id="bags"><summary>指定袋の価格と基本ルール</summary><div>
+    <p class="callout">収集日当日の<strong>朝8時30分まで</strong>に地区で決められたごみステーションへ。商店・事務所・農林漁業などの事業系ごみは出せません。</p>
+    <table><caption>有料指定袋の価格（袋の種類ごと）</caption>
+     <thead><tr><th>種類</th><th>サイズ</th><th>枚数</th><th>価格</th></tr></thead>
+     <tbody>
+      <tr><th rowspan="3" class="burn">燃えるごみ</th><td>大 40L</td><td>10枚</td><td>400円</td></tr>
+      <tr><td>小 25L</td><td>10枚</td><td>250円</td></tr>
+      <tr><td>極小 15L</td><td>20枚</td><td>300円</td></tr>
+      <tr><th rowspan="2" class="hard">燃えないごみ</th><td>中 30L</td><td>10枚</td><td>250円</td></tr>
+      <tr><td>極小 15L</td><td>20枚</td><td>300円</td></tr>
+      <tr><th rowspan="2" class="rec">ビン・缶</th><td>中 30L</td><td>10枚</td><td>200円</td></tr>
+      <tr><td>極小 15L</td><td>20枚</td><td>200円</td></tr>
+      <tr><th rowspan="2" class="pet">ペットボトル</th><td>中 30L</td><td>10枚</td><td>200円</td></tr>
+      <tr><td>極小 15L</td><td>20枚</td><td>200円</td></tr>
+     </tbody>
+    </table>
+    <h3>すべての指定袋で口を必ず結ぶ</h3>
+    <p>中身を見えなくする、袋からはみ出す、入りきらないものを載せる、袋を巻く・上下からかぶせるといった出し方では収集されません。原則、指定袋1枚に入らないものは<a href="#bulky">粗大ごみ</a>です。</p>
+    <h3>袋の使い方に例外があるもの</h3>
+    <ul>
+     <li>植木のせん定くずのみ、枝は直径10cm未満、長さ40cm以内・束の太さ30cm以内にまとめ、燃えるごみ指定袋（大）を巻きます。</li>
+     <li>棒状LED照明と傘は燃えないごみ指定袋から出ても収集可。棒状蛍光管は透明・半透明の別袋から出ても可。</li>
+     <li>紙類は種類ごとにひもで十字に、布類・電池類・蛍光管と水銀体温計はそれぞれ透明または半透明の袋で。<a href="#resources">資源物の出し方</a></li>
+    </ul>
+    <h3>事故を防ぐために</h3>
+    <p>刃物・陶磁器・ガラスは新聞紙などで包み「危険」と表示。ライターは使い切り、スプレー缶・カセットボンベも必ず使い切って<strong>穴あけ禁止</strong>。スプレー缶は製品の説明に従い屋外で中身を出し切ります。使い切れないカセットボンベは日本ガス石油機器工業会のお客様センター <a href="tel:0120-14-9996">0120-14-9996</a> へ。</p>
+   </div></details>
+   <details id="batteries"><summary>電池・蛍光管・体温計</summary><div>
+    <p class="callout"><strong>燃えないごみの日</strong>に、電池類と蛍光管・水銀体温計を分けて、それぞれ透明または半透明の別袋へ。指定袋は不要です。</p>
+    <h3>電池・充電式機器</h3>
+    <p>乾電池・コイン電池・ボタン電池・二次電池（Ni-Cd、Ni-MH、Li-ionなど）は端子をセロハンテープ等で覆って固定し、ぬらさないでください。電化製品から電池を取り出します。</p>
+    <p>充電式の携帯扇風機・電子タバコ・ワイヤレスイヤホンなども対象。電気シェーバーの刃とモバイルバッテリーのコードは燃えないごみ、電動歯ブラシの先端は燃えるごみです。</p>
+    <p class="caution"><strong>膨張した電池類はステーションに出さず</strong>、佐賀市清掃工場か南部中継所へ<a href="#bring">直接搬入</a>してください。</p>
+    <h3>蛍光管・水銀体温計</h3>
+    <p>割れた蛍光管も対象。購入時のケースに入れたまま袋に入れても構いません。電球・LED照明・電子式やアルコール式の体温計・温度計は燃えないごみ指定袋へ。</p>
+   </div></details>
+   <details id="resources"><summary>紙・布類、ビン・缶、ペットボトル、天ぷら油</summary><div>
+    <h3>紙類・布類・ビン・缶｜1・3回目の火曜</h3>
+    <ul>
+     <li>紙は種類ごとにひもで十字にしばり、なるべく雨の日を避けます。段ボール、新聞・チラシ、雑誌・書籍・包装紙・箱類、500mL以上の紙パックが対象。</li>
+     <li>名刺サイズ以上のメモ紙、包装紙、お菓子の箱、紙芯、手紙、はがき、封筒、500mL未満の紙パック、パルプモールドなどは紙袋に入れて十字にしばれます。<strong>ダンボール・雑誌は紙袋不可</strong>。</li>
+     <li>臭いや汚れ・油の付いた紙、カーボン紙、写真、粘着紙、内側がアルミの紙パック、レシート等の感熱紙、シュレッダーごみは燃えるごみ。</li>
+     <li>衣類・毛布・シーツ・タオルケットは片手で持てる量ずつ40L程度の透明・半透明袋に。破れ・汚れのある布、座布団・ふとん・カーテン・カーペットは燃えるごみ。袋に入らないものは粗大ごみ。</li>
+     <li>飲食用ビン・缶はふた・栓を外して空にし、軽くすすいでビン・缶指定袋へ。金属のふたも対象。缶のタブは付けたまま。プラのふたや栓は燃えるごみ。油付きのビン・缶と空の塗料缶は燃えないごみ。</li>
+    </ul>
+    <h3>ペットボトル｜1・3回目の水曜</h3>
+    <p>飲料、酒類、しょうゆ、みりん、酢などの「1 PET」マーク付き容器が対象。キャップとラベルは燃えるごみへ。中を軽く洗い横につぶしてペットボトル指定袋に。マークなしは対象外。ウォーターサーバーのボトル、油の付いたプラ容器は燃えるごみ。</p>
+    <h3>使用済み天ぷら油</h3>
+    <p>植物性油をふた付き容器に入れ、スーパーや公民館などの<a href="https://www.city.saga.lg.jp/main/62032.html">専用回収ボックス</a>へ。市営バスなどの燃料になります。</p>
+   </div></details>
+   <details id="plastics"><summary>プラスチック資源の拠点回収・かんたん診断</summary><div>
+    <p class="caution"><strong>診断の前に</strong>　次の3種類は拠点回収できません。充電式小型家電は発火のおそれがあるため<a href="#batteries">電池類</a>へ。注射器・投薬用バッグなど医療で使ったものは医療機関か薬局へ返却。ペットボトルは<a href="#resources">専用指定袋</a>でステーションへ。</p>
+    <div class="tool" id="quiz" aria-live="polite"></div>
+    <p>各校区公民館・エコプラザなどの開館時間内に回収。改修などで公民館が使えない地区は他施設に設置されます。<a href="https://www.city.saga.lg.jp/main/110337">佐賀市の拠点回収案内</a></p>
+   </div></details>
+   <details id="bulky"><summary>粗大ごみの予約・地区別収集日を調べる</summary><div>
+    <p>指定袋1枚に入りきらない家庭ごみが対象です。事業所で使ったものは申込不可。中には何も入れないでください。<a href="#appliances">家電4品目・パソコン</a>は別の手続きです。</p>
+    <h3>① 定期収集｜立ち会い不要</h3>
+    <p>1個につき<strong>500円・1,000円・1,500円</strong>。ごみ予約センター <a href="tel:0952-20-0609">0952-20-0609</a>（平日9:00〜16:00）または<a href="https://www.city.saga.lg.jp/main/3036.html">市の粗大ごみ案内</a>から申し込み。市内金融機関で支払い。ネット申込のみクレジットカード・PayPayも利用できます。</p>
+    <p class="callout"><strong>月末16時までに申し込み・支払いの両方を完了</strong>すると、翌月の指定日に収集。月末が土・日・年末（12/29〜31）の場合は直前の営業日まで。</p>
+    <div class="tool">
+     <h3>地区ごとの定期収集日</h3>
+     <div class="districtForm"><label>地区名<input id="area" type="search" placeholder="例：川副、なべしま" autocomplete="off"></label><label>収集月<select id="areaMonth"></select></label></div>
+     <p>その曜日の月内で<strong>2回目</strong>にあたる日です。第2週の曜日とは限りません。収集月の前月に手続きが必要です。</p>
+     <div id="district" aria-live="polite"></div>
+    </div>
+    <p>1階の玄関先で2tトラックが横付けでき、通りから見える場所へ。集合住宅は管理人などに場所を確認し1階まで降ろします。建物内には入りません。朝8時30分までにステッカーを貼り、オンライン決済なら受付番号を手書きした紙を貼ります。夕方までに順次収集、時間指定不可。</p>
+    <h3>② 臨時収集｜立ち会い必須</h3>
+    <p>地区ごとの担当業者に直接電話で日時を相談。建物内には入りません。業者の連絡先は市のホームページか佐賀市清掃工場 <a href="tel:0952-30-2430">0952-30-2430</a> へ。</p>
+    <table><thead><tr><th>2t車の荷台に占める量</th><th>料金</th></tr></thead><tbody><tr><td>1/3未満</td><td>3,200円</td></tr><tr><td>1/3以上〜2/3未満</td><td>6,400円</td></tr><tr><td>2/3以上</td><td>9,600円</td></tr></tbody></table>
+    <h3>③ 本人が直接搬入</h3>
+    <p>佐賀市清掃工場または南部中継所へ。土曜・祝日・年末は要予約。<a href="#bring">受付時間と手数料を確認</a></p>
+    <h3>自転車の防犯登録解除</h3>
+    <p>佐賀地区防犯協会　北部 <a href="tel:0952-30-8939">0952-30-8939</a> ／ 南部 <a href="tel:080-7989-6313">080-7989-6313</a></p>
+   </div></details>
+
+<details id="appliances"><summary>家電4品目・パソコンの処分方法</summary><div>
+    <h3>家電リサイクル法の対象となる4品目</h3>
+    <p>テレビ、エアコン、洗濯機・衣類乾燥機、冷蔵庫・冷凍庫・保冷庫・冷温庫。<strong>粗大ごみ収集・市施設での受け入れはできません。</strong>対象外となる製品もあるため、事前に品目、メーカー名、サイズ、リサイクル料金を<a href="https://www.rkc.aeha.or.jp/text/p_4list.html">家電リサイクル券センター</a> <a href="tel:0120-31-9640">0120-31-9640</a> で確認してください。</p>
+    <p>無許可の回収業者を利用しないでください。冷蔵庫や洗濯機などは空にして、テレビ台・エアコン室外機の足など本体と別の付属品を外します。</p>
+    <ol>
+     <li><strong>販売店またはリネットへ依頼</strong>　リサイクル料金と収集運搬料金が必要。販売店で手続きするか、<a href="https://www.renet.jp/sg-renet/">リネットジャパンリサイクル（株）の家電回収</a>にネット申込。家の中の設置場所から搬出できます。</li>
+     <li><strong>指定引取場所へ自分で搬入</strong>　郵便局で家電リサイクル券の手続き後に搬入。収集運搬料金は不要。九州産交運輸（株）佐賀センター（佐賀市鍋島町大字八戸3152）<a href="tel:0952-40-0077">0952-40-0077</a>。8:30〜16:00（12〜13時除く）、日曜・祝日・お盆・年末年始・一部土曜休。業務用など対象外の製品は持ち込めません。</li>
+     <li><strong>市に依頼（立ち会い必須）</strong>　月1回の定期収集はごみ予約センター <a href="tel:0952-20-0609">0952-20-0609</a> に電話後、郵便局で家電リサイクル券と佐賀市家電申込書（1個3,000円）の手続き。<a href="#bulky">地区別収集日</a>に回収。臨時収集は業者に申し込み、同じく郵便局で両方の手続き。家電申込書1個3,000円に加え臨時収集料金を業者に支払います。</li>
+    </ol>
+    <p>郵便局は料金の払込窓口です。リサイクル業務の問い合わせは家電リサイクル券センターへ。</p>
+    <h3>家庭用パソコン</h3>
+    <p>ノート・デスクトップPC、CRT・液晶ディスプレイ、CRT・液晶一体型PC。ごみステーションには出せません。</p>
+    <ul>
+     <li><a href="https://www.renet.jp/">リネットジャパンリサイクル（株）</a> 0570-085-800 にネット申込し、段ボールに梱包。希望日時に宅配業者が回収。3辺の合計140cm以内、20kg以内なら複数可。パソコンを含めば無料、その他小型家電のみは有料。</li>
+     <li>PCリサイクルマーク付きはメーカーが原則無料で回収。マークなしは<a href="https://www.pc3r.jp/">パソコン3R推進協会</a> <a href="tel:03-5282-7685">03-5282-7685</a> で有料回収。</li>
+     <li>佐賀市清掃工場または南部中継所への<a href="#bring">直接搬入</a>も可能です。</li>
+    </ul>
+   </div></details>
+   <details id="reject"><summary>市の受付不可品目・二輪車・消火器・医療廃棄物</summary><div>
+    <p>次のものは専門の処理業者または販売店に相談してください。</p>
+    <ul>
+     <li>仏壇・神棚、ウォーターサーバー、太陽熱温水器、太陽光パネル、電気温水器、浴槽・パイプ等。</li>
+     <li>塩化ビニール製品（波板・パイプ等）や建築廃材（スレート、瓦、ブロック、石、木切れ、パレット、断熱材、レンガなど）。</li>
+     <li>長さ1m以上または直径10cm以上の木、木の根、泥・土、農薬・薬品、のり網、大型農機具、農業用ビニール。</li>
+     <li>車・バイクの部品（ヘッドライト・ホイール等）、タイヤ、車用バッテリー、廃油・塗料、ガスボンベ、ピアノ、P箱（プラスチックケース等）、耐火金庫。</li>
+    </ul>
+    <p><strong>50ccを超えるバイク</strong>　二輪車リサイクルコールセンター <a href="tel:050-3000-0727">050-3000-0727</a><br><strong>中身が入った消火器</strong>　消火器リサイクル推進センター <a href="tel:03-5829-6773">03-5829-6773</a></p>
+    <p class="caution">在宅医療で使った注射針・針付き注射器・針付きチューブは、針を受け取った医療機関または薬局へ必ず返却してください。</p>
+   </div></details>
+   <details id="bring"><summary>直接搬入の予約・施設案内・手数料計算</summary><div>
+    <p class="caution"><strong>※ 土曜・祝日・年末は事前予約が必要</strong><br>搬入希望日の前営業日（平日）16時までに、ごみ予約センター <a href="tel:0952-20-0609">0952-20-0609</a>（平日9:00〜16:00）か<a href="https://www.city.saga.lg.jp/main/66511.html">インターネット予約の案内</a>へ。当日予約は不可。複数回・事業系は電話予約のみ。年末の受け付けは市報等で別途お知らせ。日曜・1/1〜3は休みです。</p>
+    <div class="locations">
+     <div><h3>佐賀市清掃工場</h3>佐賀市高木瀬町大字長瀬2369<br><a href="tel:0952-30-2430">0952-30-2430</a><br>月〜金 8:30〜17:00<br>土 8:30〜12:00<p>積載量4t超・高さ3.5m超・全長6.0m超の車両は搬入不可。</p></div>
+     <div><h3>佐賀市清掃工場 南部中継所</h3>佐賀市川副町大字犬井道5727<br><a href="tel:0952-45-7251">0952-45-7251</a><br>月〜金 8:30〜11:30 ／ 13:00〜16:30<br>土 8:30〜11:30<p>積載量2t超・高さ2.8m超の車両は搬入不可。</p></div>
+    </div>
+    <div class="tool">
+     <h3>家庭系ごみの手数料を計算</h3>
+     <label>持ち込むもの<select id="loadType"><option value="trash">家庭系ごみ（車両1台あたり）</option><option value="free">指定袋・分別済みの紙と布のみ</option><option value="animal">ペットの死がい（清掃工場のみ）</option></select></label>
+     <div class="row calc"><label id="weightLabel"><span id="unit">重量（kg）</span><input id="weight" type="number" min="0" step="any" inputmode="decimal" placeholder="例：75"></label><output id="cost" for="weight loadType" aria-live="polite"></output></div>
+     <p>50kgまで400円、50kg超〜100kgは600円。100kgを超えた分は50kgごとに300円加算（端数は切り上げた目安）。ペットの死がいは1体400円。指定袋、資源物として分別済みの紙・布類のみの場合は無料。</p>
+    </div>
+    <h3>持ち込む前の確認</h3>
+    <ul>
+     <li>佐賀市内の本人のごみに限ります。市内の住所・氏名を確認できる身分証明書（運転免許証など）が必須。発生場所が居住地と違う場合、発生場所を確認できる公的証明書等も必要。</li>
+     <li>種類ごとに事前に分別して積み込み、中身の見えない黒い袋や覆いで隠さないでください。ロープやシートで飛散を防止。中身を確認し、受け付けできない場合は持ち帰りです。</li>
+     <li>サンダル・スリッパ等は避け、係員の指示に従い、種類ごとに自分で降ろしてください。</li>
+     <li>畳は受付可否や枚数制限を清掃工場に事前確認。ペットの死がいは段ボールなどで梱包し清掃工場へ（動物専用焼却炉はありません）。どちらも南部中継所では受付不可。</li>
+    </ul>
+   </div></details>
+   <details id="support"><summary>補助金・奨励金・小型機器の回収ボックス</summary><div>
+    <h3>家庭用生ごみ処理容器等購入費補助金</h3>
+    <p>購入金額の1/2を補助。上限は電動生ごみ処理機15,000円、コンポスト（ダンボールコンポストなど）等の処理容器3,000円。条件あり、予算の範囲内で先着順。佐賀市清掃工場 <a href="tel:0952-30-2430">0952-30-2430</a> に事前相談。<a href="https://www.city.saga.lg.jp/main/3025.html">市の補助金案内</a></p>
+    <h3>資源物回収奨励金</h3>
+    <p>自治会・子どもクラブ・老人クラブなど、営利目的でなく自主的に回収する団体が対象。新聞・チラシ、ダンボール、雑誌類、古布（古着）に1kgあたり3円。事前登録等が必要です。清掃工場 <a href="tel:0952-30-2430">0952-30-2430</a> へ。</p>
+    <h3>携帯電話・スマートフォン・小型デジタルカメラ</h3>
+    <p>個人情報等のデータを事前に削除して、次の専用回収ボックスへ。</p>
+    <ul><li>佐賀市役所本庁1階、各支所（諸富・大和・富士・三瀬・川副・東与賀・久保田）</li><li>佐賀市民活動プラザ（佐賀商工ビル7階）</li><li>佐賀市清掃工場（高木瀬）、南部中継所（川副）</li></ul>
+   </div></details>
+   <details id="contacts"><summary>問い合わせ先・電話帳</summary><div>
+    <h3>分別・搬入・リサイクル</h3>
+    <p>佐賀市清掃工場 <a href="tel:0952-30-2430">0952-30-2430</a> ／ 南部中継所 <a href="tel:0952-45-7251">0952-45-7251</a><br><a href="#bring">各施設の受付時間と車両制限</a></p>
+    <h3>収集・不法投棄・道路上の動物死がいの通報</h3>
+    <p>環境保全課 <a href="tel:0952-30-2436">0952-30-2436</a>（月〜金 8:30〜17:00）。清掃活動、ボランティアごみ回収、カラスネット補助、ごみステーションの相談もこちら。</p>
+    <h3>再利用・リユース品の持ち込み</h3>
+    <p>エコプラザ（佐賀市清掃工場内）<a href="tel:0952-33-0520">0952-33-0520</a>（10:00〜17:00、水曜・年末年始休）。持ち込みは事前にお問い合わせください。</p>
+    <h3>粗大ごみ定期収集・直接搬入の予約</h3>
+    <p>ごみ予約センター <a href="tel:0952-20-0609">0952-20-0609</a>（平日9:00〜16:00）。<a href="https://links.odm.sagashi-superapp.city.saga.lg.jp/download">佐賀市公式スーパーアプリ</a>では予約、カレンダー・分別の確認もできます。</p>
+    <h3>専門窓口</h3>
+    <ul><li>カセットボンベお客様センター <a href="tel:0120-14-9996">0120-14-9996</a></li><li>佐賀地区防犯協会　北部 <a href="tel:0952-30-8939">0952-30-8939</a> ／ 南部 <a href="tel:080-7989-6313">080-7989-6313</a></li><li>家電リサイクル券センター <a href="tel:0120-31-9640">0120-31-9640</a></li><li>九州産交運輸（株）佐賀センター <a href="tel:0952-40-0077">0952-40-0077</a></li><li>リネットジャパンリサイクル（株） 0570-085-800</li><li>パソコン3R推進協会 <a href="tel:03-5282-7685">03-5282-7685</a></li><li>二輪車リサイクルコールセンター <a href="tel:050-3000-0727">050-3000-0727</a></li><li>消火器リサイクル推進センター <a href="tel:03-5829-6773">03-5829-6773</a></li></ul>
+   </div></details>
+  </div>
+ </section>
+</main>
+<footer class="wrap"><p>出典　佐賀市「令和8年度 ごみカレンダー・分別表」A地区用<br>家庭ごみ専用の非公式版です。外部リンクの閲覧・オンライン予約には通信が必要です。</p><a href="#top">上に戻る ↑</a></footer>
+<dialog id="dayDialog" aria-labelledby="dayTitle">
+ <div class="row"><h2 id="dayTitle"></h2><button class="square close" aria-label="閉じる"><svg class="i"><use href="#close"/></svg></button></div>
+ <div id="dayInfo"></div>
+</dialog>
+<dialog id="exportDialog" aria-labelledby="exportTitle">
+ <div class="row"><h2 id="exportTitle">カレンダーに登録</h2><button class="square close" aria-label="閉じる"><svg class="i"><use href="#close"/></svg></button></div>
+ <p>2026年4月〜2027年3月の収集予定を、選んだ区分だけまとめて保存します。</p>
+ <fieldset><legend>収集区分（複数選択可）</legend><div id="options"></div></fieldset>
+ <label>通知タイミング（日本時間）<select id="alarm"><option value="eve">前日 20:00</option><option value="morning">当日 7:30</option><option value="none">通知なし</option></select></label>
+ <button class="primary" id="download"></button>
+ <p class="footnote">予定は当日8:00〜8:30です。保存した .ics を Google カレンダー、Appleカレンダー、Outlook などで読み込んでください。重複登録に注意し、取り込み後に通知設定をご確認ください。アプリにより通知が引き継がれない場合があります。</p>
+</dialog>
+<script>
+
+'use strict';
+// 日付は日本時間の暦日。計算では時差・夏時間の影響を避けるため UTC の日付だけを使う。
+const first='2026-04-01',last='2027-03-31',week='日月火水木金土';
+const iso=d=>d.toISOString().slice(0,10);
+const today=()=>iso(new Date(Date.now()+9*3600000));
+const shift=(s,n)=>iso(new Date(Date.parse(s)+n*86400000));
+const wd=s=>new Date(s).getUTCDay();
+const fmt=s=>`${+s.slice(5,7)}月${+s.slice(8)}日（${week[wd(s)]}）`;
+const short=s=>`${+s.slice(5,7)}/${+s.slice(8)}（${week[wd(s)]}）`;
+const ym=m=>`${m.slice(0,4)}年${+m.slice(5,7)}月`;
+const months=Array.from({length:12},(_,i)=>iso(new Date(Date.UTC(2026,i+3,1))).slice(0,7));
+const needsBooking=[
+ [4,11,18,25,29],[2,4,5,6,9,16,23,30],[6,13,20,27],
+ [4,11,18,20,25],[1,8,11,15,22,29],[5,12,19,21,22,23,26],
+ [3,10,12,17,24,31],[3,7,14,21,23,28],[5,12,19,26,29,30,31],
+ [9,11,16,23,30],[6,11,13,20,23,27],[6,13,20,22,27]
+];
+const types={
+ burn:{name:'燃えるごみ',mini:'燃える',icon:'flame',rule:'毎週 月・木曜',bag:'燃えるごみ指定袋（大・小・極小）',note:'生ごみは水気を切り、袋の口をしっかり結ぶ。電池や金属を混ぜない。'},
+ hard:{name:'燃えないごみ',mini:'不燃',icon:'pan',rule:'2・4回目の火曜',bag:'燃えないごみ指定袋（中・極小）',note:'刃物や割れ物は新聞紙で包み「危険」と表示。電池類と蛍光管・水銀体温計はそれぞれ透明か半透明の別袋へ。'},
+ pet:{name:'ペットボトル',mini:'PET',icon:'bottle',rule:'1・3回目の水曜',bag:'ペットボトル指定袋（中・極小）',note:'PETマークを確認。キャップとラベルは燃えるごみへ。中を軽く洗い、横につぶす。'},
+ rec:{name:'紙・布類 ビン・缶',mini:'紙・布<br>ビン缶',icon:'paper',rule:'1・3回目の火曜',bag:'紙は種類別に十字にしばる。布は透明・半透明袋、ビン・缶は専用指定袋。',note:'紙はなるべく雨の日を避ける。布は片手で持てる量に。ビン・缶はふたと栓を外して空にし、軽くすすぐ。缶のタブは外さない。'}
+};
+const keys=Object.keys(types);
+const days={};
+for(let date=first;date<=last;date=shift(date,1)){
+ const m=months.indexOf(date.slice(0,7)),d=+date.slice(8),w=wd(date),nth=Math.ceil(d/7);
+ const closed=date>='2027-01-01'&&date<='2027-01-03',skip=date==='2026-12-31';
+ let kind=null;
+ if(!closed&&!skip){
+  if(w===1||w===4)kind='burn';
+  if(w===2&&nth<=4)kind=nth%2?'rec':'hard';
+  if(w===3&&(nth===1||nth===3))kind='pet';
+ }
+ days[date]={date,kind,closed,skip,booking:needsBooking[m].includes(d)};
+}
+const events=Object.values(days).filter(x=>x.kind);
+const fee=kg=>kg<=50?400:kg<=100?600:600+Math.ceil((kg-100)/50)*300;
+function secondDay(month,weekday){
+ const start=month+'-01';
+ return shift(start,7+(weekday-wd(start)+7)%7);
+}
+// RFC 5545。継続行の空白を含めて UTF-8 で 75 オクテット以内。
+function fold(line){
+ const enc=new TextEncoder();let bytes=0,out='';
+ for(const ch of line){
+  const size=enc.encode(ch).length;
+  if(bytes+size>75){out+='\r\n ';bytes=1}
+  bytes+=size;out+=ch;
+ }
+ return out;
+}
+function icsText(s){return s.replace(/\\/g,'\\\\').replace(/[,;]/g,'\\$&').replace(/\r?\n/g,'\\n')}
+function makeICS(selected=keys,alarm='eve'){
+ const stamp=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Saga A//Household Collection 2026//JA','CALSCALE:GREGORIAN',
+ 'X-WR-CALNAME:佐賀市 A地区 ごみ収集（令和8年度）','X-WR-TIMEZONE:Asia/Tokyo',
+ 'BEGIN:VTIMEZONE','TZID:Asia/Tokyo','BEGIN:STANDARD','DTSTART:19700101T000000','TZOFFSETFROM:+0900','TZOFFSETTO:+0900','TZNAME:JST','END:STANDARD','END:VTIMEZONE'];
+ for(const {date,kind,booking} of events){
+  if(!selected.includes(kind))continue;
+  const t=types[kind],day=date.replace(/-/g,''),summary=icsText(t.name+'（佐賀市 A地区）');
+  const desc=['収集当日の朝8時30分までに地区のごみステーションへ。',t.bag,t.note];
+  if(booking)desc.push('※施設への直接搬入は要予約。');
+  lines.push('BEGIN:VEVENT',`UID:saga-a-${day}-${kind}@saga-gomi.local`,'DTSTAMP:'+stamp,
+   'DTSTART;TZID=Asia/Tokyo:'+day+'T080000','DTEND;TZID=Asia/Tokyo:'+day+'T083000',
+   'SUMMARY:'+summary,'DESCRIPTION:'+icsText(desc.join('\n')),'TRANSP:TRANSPARENT');
+  if(alarm!=='none')lines.push('BEGIN:VALARM','TRIGGER:'+(alarm==='eve'?'-PT12H':'-PT30M'),'ACTION:DISPLAY','DESCRIPTION:'+summary+' 朝8時30分まで','END:VALARM');
+  lines.push('END:VEVENT');
+ }
+ lines.push('END:VCALENDAR');
+ return lines.map(fold).join('\r\n')+'\r\n';
+}
+
+const groups={all:'すべて',burn:'燃えるごみ',hard:'燃えないごみ',bat:'電池・蛍光管',res:'資源物（紙・布・ビン缶・PET）',plastic:'プラ拠点回収',big:'粗大ごみ',pc:'家電4品目・PC',no:'受付不可・専門回収'};
+const paths={
+ burn:['burn','燃えるごみ','燃えるごみ指定袋｜15・25・40L','burn','bags'],
+ hard:['hard','燃えないごみ','燃えないごみ指定袋｜15・30L','hard','bags'],
+ cell:['bat','電池類','透明・半透明の別袋｜指定袋不要','hard','batteries'],
+ tube:['bat','蛍光管・水銀体温計','透明・半透明の別袋｜指定袋不要','hard','batteries'],
+ pet:['res','ペットボトル','ペットボトル指定袋｜15・30L','pet','resources'],
+ can:['res','ビン・缶','ビン・缶指定袋｜15・30L','rec','resources'],
+ paper:['res','紙類','種類別にひもで十字にしばる','rec','resources'],
+ scrap:['res','紙類','紙袋に入れ、ひもで十字にしばる','rec','resources'],
+ cloth:['res','布類','透明・半透明の袋（40L程度）','rec','resources'],
+ plastic:['plastic','プラ拠点回収','公民館・エコプラザなどの回収箱',null,'plastics'],
+ big:['big','粗大ごみ','定期収集は1個500・1,000・1,500円',null,'bulky'],
+ tv:['pc','家電4品目','リサイクル料金＋方法により収集運搬料',null,'appliances'],
+ pc:['pc','パソコン','宅配回収はPCを含むと無料（規格内）',null,'appliances'],
+ no:['no','市施設で受付不可','販売店・専門処理業者に料金を確認',null,'reject'],
+ med:['no','医療機関・薬局へ返却','ごみステーション・市施設は不可',null,'reject'],
+ box:['no','専用回収ボックス','市役所・各支所・清掃工場など',null,'support'],
+ oil:['no','使用済み天ぷら油の回収','ふた付き容器で専用回収ボックスへ',null,'resources'],
+ direct:['no','清掃工場のみ','直接搬入｜事前に施設へ確認',null,'bring'],
+ swollen:['bat','膨張した電池類','清掃工場または南部中継所へ直接搬入',null,'batteries']
+};
+function norm(s){
+ return s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96))
+ .replace(/[\s・「」()、。/／]/g,'').replace(/[-―‐－ー]/g,'').replace(/ねこ(の)?ずな/g,'ねこ$1すな');
+}
+const bagPrices={
+ burn:'15L 20枚300円 ／ 25L 10枚250円 ／ 40L 10枚400円',
+ hard:'15L 20枚300円 ／ 30L 10枚250円',
+ pet:'15L 20枚200円 ／ 30L 10枚200円',
+ can:'15L 20枚200円 ／ 30L 10枚200円'
+};
+const items=[];
+// 1行に共通の出し方を持つ品目をまとめ、読みと別名は品目ごとに索引化する。
+function add(path,names,note){
+ for(const entry of names.split('|')){
+  const [name,...aliases]=entry.split(' ');
+  const [group,label,bag,kind,guide]=paths[path];
+  items.push({name,group,label,bag,price:bagPrices[path],kind,guide,note,fields:[name,...aliases].map(norm),tag:norm(label)});
+ }
+}
+add('pet','ペットボトル ぺっとぼとる PET petボトル 飲料水 水 お茶 しょうゆ 醤油 みりん 酢 酒 ジュース 調味料ボトル','PETマーク付きの飲料・酒・しょうゆ・みりん・酢など。キャップとラベルを外し、中を軽く洗い横につぶす。油付きは燃えるごみ。');
+add('paper','ダンボール 段ボール 段ぼーる だんぼうる ダンボール箱','断面が波状のもの。紙袋には入れず、ひもで十字にしばる。なるべく雨の日を避ける。');
+add('hard','フライパン ふらいぱん 鍋 なべ 調理器具|鍋 なべ 片手鍋 両手鍋|やかん 薬缶 ケトル|針金ハンガー はりがねはんがー 金属製ハンガー 金属ハンガー ワイヤーハンガー|金属製品 きんぞく 金属 鉄 アルミ製品 アルミニウム','指定袋1枚に収めて口を結ぶ。入らない大きさは粗大ごみ。');
+add('cell','乾電池 かんでんち 電池 でんち アルカリ マンガン 単三 単四 単3 単4|コイン電池 こいんでんち|ボタン電池 ぼたんでんち|充電式電池 じゅうでんしきでんち 二次電池 にじでんち ニカド ニッケル水素 リチウムイオン Li-ion Ni-Cd Ni-MH リチウム電池 バッテリー','端子をセロハンテープなどで覆って固定し、ぬらさない。燃えないごみの日に別袋で。膨張時は施設へ直接搬入。');
+add('cell','モバイルバッテリー もばいるばってりー 携帯充電器 充電池 リチウムイオン電池 モバイル電池','ぬらさず、端子をテープで覆う。コードは燃えないごみ。膨張した場合は袋で出さず、清掃工場か南部中継所へ直接搬入。');
+add('hard','スプレー缶 すぷれーかん エアゾール缶 ヘアスプレー','屋外で製品の説明に従い、噴射音がしなくなるまで使い切る。穴あけ禁止。');
+add('hard','傘 かさ 雨傘 日傘 折りたたみ傘 ビニール傘','指定袋からのはみ出しが認められる例外。袋の口は必ず結ぶ。');
+add('burn','ふとん（袋に入るもの） 布団 ふとん 掛け布団 敷き布団 羽毛布団 寝具|座布団 ざぶとん|まくら 枕|クッション くっしょん|ぬいぐるみ 縫いぐるみ','綿や羽毛入りは布資源に混ぜない。指定袋1枚に入らなければ粗大ごみ。');
+add('burn','猫砂（木・紙・おから系） 猫の砂 ねこすな ねこのすな ネコ砂 猫砂 木製 紙製 おから','木・紙・おから系は燃えるごみ。鉱物・シリカゲル系は燃えないごみ。');
+add('hard','猫砂（鉱物・シリカゲル系） 猫の砂 ねこすな ねこのすな ネコ砂 猫砂 不燃性 こうぶつ','汚物を取り除き、透明袋に「猫砂」と書いて燃えないごみ指定袋へ。');
+add('burn','ビーズクッション びーずくっしょん ビーズソファ','中身が飛び出さないよう透明袋などに入れ「ビーズクッション入り」と書いて指定袋へ。入らない場合は粗大ごみ。');
+add('oil','使用済み天ぷら油 天麩羅油 てんぷらあぶら てんぷらゆ サラダ油 植物性油 食用油 廃食油 揚げ油','植物性油はスーパー・公民館などの専用回収箱へ。市営バスなどの燃料に再利用。');
+add('burn','紙おむつ おむつ かみおむつ オムツ 紙オムツ','汚物をトイレに流してから指定袋へ。');
+add('burn','竹串 たけぐし 串 くし','竹串は折った状態でビニール袋や紙に包んでから指定袋へ。先端が突き出ないようにする。');
+add('tube','蛍光管 けいこうかん 蛍光灯 けいこうとう 蛍光ランプ 直管 丸型|割れた蛍光管 われたけいこうかん 割れた蛍光灯','燃えないごみの日に別袋へ。購入時のケースも使用可。棒状の蛍光管は袋から出ても可。LEDや電球は燃えないごみ指定袋へ。');
+add('tube','水銀体温計 すいぎんたいおんけい 水銀入り体温計 体温計','水銀を含むものは蛍光管と同じ扱い。電子式・アルコール式は燃えないごみ指定袋へ。');
+add('burn','レシート れしーと 感熱紙 かんねつし 領収書|カーボン紙 かーぼんし|ノーカーボン紙 のーかーぼんし|写真 しゃしん|粘着紙 ねんちゃくし シール|複写伝票 ふくしゃでんぴょう|圧着はがき あっちゃくはがき 圧着ハガキ|シュレッダーごみ しゅれっだー 細断紙|アルミ付き紙パック アルミ あるみ 紙パック 内側がアルミ 酒パック','資源の紙類には混ぜず、燃えるごみへ。');
+add('can','アルミ缶 あるみかん 空き缶 あきかん ビール缶 飲料缶|スチール缶 すちーるかん 空缶|食品の空き缶 しょくひんのあきかん 缶詰 かんづめ 空き缶|飲食用の空きビン あきびん 空き瓶 ガラス瓶 飲料びん 酒瓶 ガラスびん ビン 瓶','ふたや栓を外し、空にして軽くすすぐ。缶のタブは切り離さない。油が付いたものは燃えないごみ。');
+add('can','金属製のふた きんぞくせいのふた 金属の蓋 金属製のフタ アルミのふた 王冠','飲食用のビン・缶から外す。プラスチックのふたや栓は燃えるごみ。');
+add('med','注射針 ちゅうしゃばり ちゅうしゃしん 針 在宅医療|針付き注射器 はりつきちゅうしゃき 注射器 ちゅうしゃき|針付きチューブ はりつきちゅーぶ|投薬用バッグ とうやくようばっぐ 医療用バッグ 医療廃棄物','受け取った医療機関または薬局へ必ず返却。プラの拠点回収にも入れない。');
+add('burn','生ごみ なまごみ 食品残さ 台所 野菜くず 残飯|酒粕 さけかす 酒かす','水分をしっかり切る。');
+add('burn','紙くず かみくず|汚れた紙 よごれたかみ 油のついた紙|においのついた紙 匂い 臭い 洗剤の箱 線香の箱|ティッシュ てぃっしゅ 鼻紙','汚れ・臭い・油のある紙は紙資源に混ぜない。使用後のティッシュは透明袋等に入れ空気を抜き口を結ぶ。');
+add('burn','使用後のマスク ますく 不織布マスク','透明袋などに入れ、空気を抜き、口を結んでから指定袋へ。');
+add('burn','木くず きくず 木片|ゴム製品 ごむ ボール ゴム手袋 長靴|皮革製品 ひかく 革製品 かわ ベルト 靴 くつ 革靴 かばん 鞄 バッグ','ゴム・皮革の少量の金属部品はそのままで可。袋に収まらない大きさは粗大ごみの条件も確認。');
+add('burn','使い捨てカイロ かいろ 懐炉|保冷剤 ほれいざい','資源物に混ぜず燃えるごみ指定袋へ。');
+add('burn','草 くさ 雑草 草刈り|落ち葉 おちば 枯葉','土を必ず落とす。土そのものは市の施設で受付不可。');
+add('burn','植木のせん定くず 剪定 せんていくず 剪定枝 枝 えだ 庭木 植木','枝の直径10cm未満。長さ40cm以内・束の太さ30cm以内にまとめ、燃えるごみ指定袋（大）を巻く。せん定くずのみの例外。');
+add('burn','汚れた布類 よごれたぬの よごれたふく 衣類|破れた布類 やぶれたぬの 破れた服|カーテン かーてん|カーペット かーぺっと じゅうたん 絨毯','布類の資源回収には出さない。指定袋1枚に入らなければ粗大ごみ。');
+add('burn','プラスチック製品 プラスチック プラ製品 プラスチックごみ|おもちゃ 玩具 がんぐ プラスチック玩具|CD シーディー ディスク|DVD ディーブイディー|発泡スチロール はっぽうすちろーる 発砲スチロール','付属の少量の金属は分別が難しければそのままで可。電池は別にする。対象のプラスチックは拠点回収も確認。');
+add('burn','シャンプーの容器 しゃんぷー ボトル|ソースの容器 そーす 調味料容器|灯油ポリ容器 とうゆ 灯油缶 ポリタンク','中身を空にして出す。廃油は入れない。');
+add('burn','食品トレイ しょくひんとれい 食品トレー 白色トレイ','軽く洗って、できるだけ店頭回収へ。');
+add('burn','ペットボトルのキャップ ペットボトルキャップ ふた 蓋 プラスチックのフタ 栓|ペットボトルのラベル ペットボトルラベル フィルム','ボトルから外す。ペットボトル指定袋には入れない。');
+add('burn','ウォーターサーバーのボトル ウォーターサーバーボトル 水ボトル|油の付いたペットボトル 油の容器 油ボトル 汚れたペットボトル','中を空にし、ペットボトルの資源回収には混ぜない。');
+add('burn','汚れたパンの袋 ぱんのふくろ パン袋 ビニール袋|食品くず付きのトレー 食品トレイ トレイ 汚れたプラ','食品くずや油が付いたままのものはプラ拠点回収の対象外。');
+add('plastic','プラスチック資源 プラごみ プラ資源 プラスチック製品 プラスチック容器 ぷらすちっく|きれいなパンの袋 パン袋 ぱんのふくろ|きれいな食品トレー 食品トレイ 食品トレー','プラ素材100%・油や食品くずなし・30cm以内が条件。各施設の開館時間内に。充電式小型家電、医療系、PETボトルは対象外。');
+add('hard','包丁 ほうちょう 刃物 はもの ナイフ|はさみ ハサミ 鋏|陶磁器 とうじき 陶器 食器|茶碗 ちゃわん 食器|皿 さら 食器|ガラス製品 がらす コップ 割れたガラス ガラス片','新聞紙などで包み、「危険」と書いて安全にしてから指定袋へ。');
+add('hard','電球 でんきゅう 白熱電球|LED照明 えるいーでぃー LED電球 棒状LED 直管LED','蛍光管とは別。割れ物は安全に包む。棒状のLED照明は指定袋から出ても可。');
+add('hard','電子式体温計 でんししきたいおんけい 電子体温計 体温計|アルコール式体温計 あるこーるしきたいおんけい|温度計 おんどけい 電子式温度計 アルコール式温度計','電子式・アルコール式が対象。電池は取り除いて別袋に。水銀体温計は別扱い。');
+add('hard','油の付いたガラスビン あぶら 油瓶 オリーブオイル 化粧品 乳液 クリームの瓶|油の付いた缶 あぶら 油缶|空の塗料缶 とりょうかん ペンキ缶','中身を空にして出す。塗料や廃油自体は市施設で受付不可。');
+add('hard','ライター らいたー 使い捨てライター','爆発・火災防止のため必ず使い切り、中身を空にする。');
+add('hard','カセットボンベ かせっとぼんべ カセットガス ガス缶','使い切って出す。穴あけ禁止。残っている場合はカセットボンベお客様センター（0120-14-9996）へ。');
+add('hard','小型の電化製品 小型家電 こがたかでん 電化製品|炊飯器 すいはんき ジャー|ゲーム機 げーむき|ドライヤー どらいやー|電話機 でんわき 固定電話|体重計 たいじゅうけい|アイロン あいろん|ラジオ らじお|オーディオ製品 おーでぃお ステレオ|電気スタンド でんきすたんど 卓上ライト|カメラ かめら|ビデオカメラ びでおかめら|オーブン おーぶん|トースター とーすたー オーブントースター','製品の電池類は取り除き、電池類として別袋へ。指定袋に入らない大きさは粗大ごみ。');
+add('hard','充電コード こーど ケーブル モバイルバッテリーのコード|電気シェーバーの刃 かみそり 替刃','本体の電池類と分ける。刃は安全に包み「危険」と表示。');
+add('cell','電気シェーバー でんきしぇーばー 髭剃り|電動歯ブラシ でんどうはぶらし|携帯型扇風機 けいたいがたせんぷうき ハンディファン 携帯扇風機|電子タバコ でんしたばこ 加熱式たばこ|ワイヤレスイヤホン わいやれすいやほん イヤフォン','充電式は電池類として別袋へ。シェーバーの刃は燃えないごみ、歯ブラシの先端は燃えるごみ。膨張時は直接搬入。');
+add('burn','電動歯ブラシの先端 替えブラシ はぶらし','先端部分のみ。本体は電池類へ。');
+add('swollen','膨張した電池 ぼうちょう 膨らんだ電池 膨張したモバイルバッテリー 膨らんだバッテリー ふくらんだ','ごみステーションには出さず、施設へ直接持ち込む。土曜・祝日・年末は要予約。');
+add('paper','新聞 しんぶん 新聞紙|チラシ ちらし 折込広告|雑誌 ざっし|書籍 しょせき 本 ほん 漫画|包装紙 ほうそうし|紙の箱 かみばこ 箱類|牛乳パック（500mL以上） ぎゅうにゅうぱっく 紙パック 飲料パック','種類別に十字にしばる。雑誌・段ボールは紙袋不可。内側がアルミの紙パックは燃えるごみ。なるべく雨の日を避ける。');
+add('scrap','メモ紙 めもがみ 雑紙 雑がみ|お菓子の箱 おかしのはこ 紙箱|ティッシュの箱 ティッシュペーパーの箱 空き箱|ラップの芯 らっぷのしん 紙芯|トイレットペーパーの芯 といれっとぺーぱーのしん 紙芯|手紙 てがみ|はがき 葉書 ハガキ|封筒 ふうとう|紙パック（500mL未満） かみぱっく 牛乳パック|パルプモールド ぱるぷもーるど 紙製クッション材 緩衝材','メモ紙・包装紙は名刺サイズ以上。紙パックの内側がアルミの場合や圧着はがきは燃えるごみ。');
+add('cloth','衣類 いるい 服 古着 ふく 洋服 古布 布類|毛布 もうふ|シーツ しーつ|タオルケット たおるけっと','片手で持てる量に分ける。汚れ・破れのあるもの、綿・羽毛入りは燃えるごみ。');
+add('big','自転車 じてんしゃ チャリ','防犯登録を解除。佐賀地区防犯協会の北部または南部へ連絡のうえ手続き。');
+add('big','タンス 箪笥 たんす 家具|ベッド べっど ベット|ソファ そふぁ ソファー|テーブル てーぶる 机 つくえ|ストーブ すとーぶ ヒーター 暖房器具|ふとん（袋に入らないもの） ふとん 布団 粗大ごみ','指定袋1枚に収まらないもの。中を空にする。定期・臨時収集または本人による直接搬入を選ぶ。');
+add('tv','テレビ てれび TV 液晶テレビ ブラウン管テレビ|エアコン えあこん 室外機 クーラー|洗濯機 せんたくき 洗濯乾燥機|衣類乾燥機 いるいかんそうき 乾燥機|冷蔵庫 れいぞうこ|冷凍庫 れいとうこ|保冷庫 ほれいこ|冷温庫 れいおんこ','粗大ごみ・市施設への持ち込み不可。品目・メーカー・サイズで料金を確認し、販売店、指定引取場所または市の専用収集へ。');
+add('pc','ノートパソコン のーとぱそこん パソコン PC ノートPC|デスクトップパソコン ですくとっぷぱそこん デスクトップPC|CRTディスプレイ ブラウン管モニター CRTモニター パソコン|液晶ディスプレイ えきしょうでぃすぷれい モニター パソコンモニター|ディスプレイ一体型パソコン いったいがたぱそこん 一体型PC 液晶一体型 CRT一体型','ごみステーション不可。宅配、メーカー等による回収または清掃工場・南部中継所へ直接搬入。');
+add('no','タイヤ たいや 車のタイヤ|車・バイクの部品 くるま ぶひん 自動車部品|ヘッドライト へっどらいと|ホイール ほいーる|車用バッテリー 自動車バッテリー カーバッテリー ばってりー 車のバッテリー','車両用は市で受付不可。販売店か専門の処理業者へ相談。モバイルバッテリーは電池類。');
+add('no','消火器（中身あり） しょうかき 消火器','中身のあるものは市施設で受付不可。消火器リサイクル推進センター（03-5829-6773）へ。');
+add('no','バイク（50cc超） ばいく オートバイ 二輪車 にりんしゃ','50ccを超えるものは二輪車リサイクルコールセンター（050-3000-0727）へ。');
+add('no','仏壇 ぶつだん|神棚 かみだな|ウォーターサーバー本体 うぉーたーさーばー|太陽熱温水器 たいようねつおんすいき|電気温水器 でんきおんすいき|太陽光パネル たいようこうぱねる ソーラーパネル|浴槽 よくそう 風呂釜|パイプ ぱいぷ|塩化ビニール製品 えんかびにーる 塩ビ 波板|建築廃材 けんちくはいざい 建材|スレート すれーと|瓦 かわら|ブロック ぶろっく コンクリートブロック|石 いし|建築用の木切れ きぎれ 木材|パレット ぱれっと|断熱材 だんねつざい|レンガ れんが 煉瓦|長さ1m以上または直径10cm以上の木 き 木材 丸太|木の根 きのね 切り株|泥 どろ|土 つち 園芸土|農薬 のうやく|薬品類 やくひん|のり網 のりあみ 海苔網|大型農機具 おおがたのうきぐ トラクター|農業用ビニール のうぎょうようびにーる|廃油 はいゆ エンジンオイル|塗料 とりょう ペンキ|ピアノ ぴあの|P箱 ぴーばこ ビールケース プラスチックケース|耐火金庫 たいかきんこ 金庫|ガスボンベ がすぼんべ プロパンガス','ごみステーション・粗大ごみ・市の処理施設は利用不可。専門の処理業者または販売店へ相談。');
+add('box','携帯電話 けいたいでんわ ガラケー 携帯|スマートフォン すまーとふぉん スマホ iPhone|小型デジタルカメラ デジカメ でじたるかめら','個人情報などのデータを事前に削除。市の専用回収ボックスへ。');
+add('direct','畳 たたみ','受け付けできない場合や枚数制限があるため、必ず清掃工場へ事前に問い合わせる。南部中継所は不可。');
+add('direct','ペットの死がい ぺっとのしがい 死骸 犬 猫 動物','1体400円。ダンボールなどで梱包し清掃工場へ。動物専用の焼却炉はなく、南部中継所では受付不可。');
+
+const $=id=>document.getElementById(id);
+const icon=(name,cls='')=>`<svg class="i ${cls}" aria-hidden="true"><use href="#${name}"/></svg>`;
+const monthOf=s=>Math.min(11,Math.max(0,(+s.slice(0,4)-2026)*12+(+s.slice(5,7)-4)));
+let real=today(),base=real,monthIndex=monthOf(base),filter='all',category='all',limit=12;
+let following={},pastCutoff=false;
+function getCutoff(){const d=new Date(Date.now()+9*3600000);return base===real&&d.getUTCHours()*60+d.getUTCMinutes()>=510}
+function until(s){
+ const n=(Date.parse(s)-Date.parse(base))/86400000;
+ return n===0?'本日':`あと${n}日`;
+}
+function notice(day){
+ if(!day)return '年度の範囲外です。収集予定は確認できません。';
+ const notes=[];
+ if(day.skip)notes.push('12月31日は燃えるごみの収集はありません。');
+ if(day.closed)notes.push('1月1日〜3日は休業日です。');
+ if(day.booking)notes.push('※ 直接搬入は要予約（前営業日16時まで・当日予約不可）。');
+ if(day.date>='2026-12-29'&&day.date<='2026-12-31')notes.push('年末の搬入は市報等で別途お知らせ。');
+ return notes.join(' ');
+}
+function dayCard(s,isNow){
+ const d=days[s],t=types[d?.kind],isTest=base!==real;
+ const dateLabel=isTest?(isNow?'指定日':'翌日'):(isNow?'今日':'明日');
+ const title=t?.name||(!d?'対象期間外':d.closed?'休業日':'収集なし');
+ const deadline=isNow&&pastCutoff?'朝8時30分まで（締切済）':'朝8時30分まで';
+ const msg=!d?'令和8年度の範囲外':d.skip?'燃えるごみはお休み':d.closed?'1月1日〜3日':'定期収集はお休み';
+ return `<div class="dateLine"><strong>${dateLabel}</strong>${fmt(s)}</div>
+ <div class="heroName ${d?.kind||''}">${t?icon(t.icon):icon('leaf')}${title}</div>
+ <div class="time">${t?icon('clock')+deadline:msg}</div>
+ ${d?`<button class="detailLink" data-date="${s}">${t?'出し方を見る':'詳細を見る'}${icon('right','sm')}</button>`:''}`;
+}
+function dashboard(){
+ pastCutoff=getCutoff();
+ $('baseText').textContent=base===real?'日付を変更':base.replaceAll('-','/');
+ $('resetDate').hidden=base===real;
+ $('baseDate').value=days[base]?base:'';
+ $('now').innerHTML=dayCard(base,true);
+ $('tomorrow').innerHTML=dayCard(shift(base,1),false);
+ $('warnings').innerHTML=[base,shift(base,1)].map((s,i)=>{
+  const d=days[s],msg=notice(d);
+  if(!msg||(!d&&i))return '';
+  return `<div class="warning"><b>${short(s)}</b><span>${msg}</span>${d?.booking?'<a href="#bring">予約案内</a>':''}</div>`
+ }).join('');
+ $('reference').textContent=!days[base]?'令和8年度内の予定':base!==real?'指定日を含む予定':pastCutoff?'朝8時30分を過ぎたため翌日以降を表示':'今日の収集を含む';
+ $('next').innerHTML=keys.map(k=>{
+  const t=types[k],s=events.find(e=>e.kind===k&&(pastCutoff?e.date>base:e.date>=base))?.date;
+  following[k]=s;
+  return `<button class="next ${k}" ${s?`data-date="${s}"`:'disabled'}>
+  <span class="nextTop"><span class="disc">${icon(t.icon)}</span><span>${t.name}</span></span>
+  <span class="nextDate">${s?`<strong>${+s.slice(5,7)}/${+s.slice(8)}</strong>（${week[wd(s)]}）<em>${until(s)}</em>`:'年度内の予定なし'}</span>
+  <span class="rule">${t.rule}${s?icon('right','sm'):''}</span></button>`;
+ }).join('');
+}
+function changeDate(newBase){
+ base=newBase;monthIndex=monthOf(base);
+ const m=months[monthIndex+1]||months[11];
+ $('areaMonth').value=m;
+ dashboard();renderMonth();search();districts();
+}
+$('baseDate').onchange=e=>{
+ if(days[e.target.value])changeDate(e.target.value);
+ else if(e.target.value)e.target.reportValidity();
+ else e.target.value=days[base]?base:'';
+};
+$('baseDate').onblur=e=>{if(!days[e.target.value])e.target.value=days[base]?base:''};
+$('baseDate').onclick=e=>{try{e.target.showPicker()}catch{}};
+$('resetDate').onclick=()=>changeDate(today());
+function refresh(){
+ const now=today(),wasLive=base===real;
+ if(now!==real){real=now;changeDate(wasLive?now:base)}
+ else if(getCutoff()!==pastCutoff){dashboard();search()}
+}
+setInterval(refresh,30000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+function fillChips(el,options,active){
+ $(el).innerHTML=Object.entries(options).map(([k,v])=>`<button data-key="${k}" class="${k}" aria-pressed="${active===k}">${types[k]?'<span class="dot"></span>':''}${v}</button>`).join('');
+}
+function markChip(el,k){
+ $(el).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.key===k));
+}
+const monthOptions=months.map(m=>`<option value="${m}">${ym(m)}</option>`).join('');
+$('month').innerHTML=$('areaMonth').innerHTML=monthOptions;
+fillChips('filters',{all:'すべて',...Object.fromEntries(keys.map(k=>[k,types[k].name]))},filter);
+$('filters').onclick=e=>{
+ const key=e.target.closest('button')?.dataset.key;if(!key)return;
+ filter=key;markChip('filters',key);renderMonth();
+};
+function renderMonth(){
+ const m=months[monthIndex],firstWeekday=wd(m+'-01');
+ $('monthTitle').textContent=ym(m);
+ $('month').value=m;
+ $('prev').disabled=monthIndex===0;
+ $('after').disabled=monthIndex===11;
+ $('thisMonth').disabled=!days[real];
+ $('printed').textContent=`佐賀市 A地区　${ym(m)}　${types[filter]?.name||'全区分'}　収集当日の朝8時30分まで`;
+ let cells=[...week].map(w=>`<div class="dow">${w}</div>`);
+ const blank='<span class="blank"></span>';
+ cells.push(...Array(firstWeekday).fill(blank));
+ for(const d of Object.values(days)){
+  const s=d.date;if(!s.startsWith(m))continue;
+  const k=d.kind,t=types[k],visible=t&&(filter==='all'||filter===k);
+  const tag=d.closed?'休業日':d.skip?'収集なし':'';
+  const label=fmt(s)+' '+(t?.name||tag||'収集なし')+(d.booking?' 直接搬入要予約':'');
+  const active=s===base;
+  cells.push(`<button class="day${active?' active':''}" data-date="${s}" aria-label="${label}" ${s===real?'aria-current="date"':''}>
+   <span class="num">${+s.slice(8)}</span>${active?`<small>${s===real?'今日':'指定日'}</small>`:''}${d.booking?'<b class="mark">※</b>':''}
+   ${visible?`<span class="badge ${k}"><span class="long">${t.name}</span><span class="mini">${t.mini}</span></span>`:tag?`<span class="badge special">${tag}</span>`:''}
+  </button>`);
+ }
+ while(cells.length%7)cells.push(blank);
+ $('grid').innerHTML=cells.join('');
+ $('monthNote').textContent=m==='2026-12'?'12/31は燃えるごみの収集なし。年末の直接搬入は市報等で別途お知らせ。':m==='2027-01'?'1/1〜1/3は休業日です。':'';
+}
+$('prev').onclick=()=>{if(monthIndex>0)monthIndex--;renderMonth()};
+$('after').onclick=()=>{if(monthIndex<11)monthIndex++;renderMonth()};
+$('month').onchange=e=>{monthIndex=months.indexOf(e.target.value);renderMonth()};
+$('thisMonth').onclick=()=>{monthIndex=monthOf(real);renderMonth()};
+$('printMonth').onclick=()=>window.print();
+function showDay(date){
+ const d=days[date],t=types[d.kind],msg=notice(d);
+ const next=events.find(e=>e.date>date);
+ $('dayTitle').textContent=date.slice(0,4)+'年'+fmt(date);
+ $('dayInfo').innerHTML=(t?`<h3 class="heroName ${d.kind}">${icon(t.icon)}${t.name}</h3>
+ <p><strong>収集当日の朝8時30分まで</strong>に地区のごみステーションへ。</p>
+ <p class="callout">${t.bag}</p><p>${t.note}</p>
+ <p>指定袋の口は必ず結んでください。<a href="#bags">価格とルール</a></p>
+ ${d.kind==='hard'?'<a href="#batteries">電池・蛍光管の扱い</a>':d.kind==='burn'?'<a href="#plastics">プラスチックの拠点回収</a>':'<a href="#resources">資源物の出し方</a>'}`:
+ `<p class="callout">${d.closed?'休業日です。':''}ごみの収集はありません。</p>
+ <p>${next?`次回は ${fmt(next.date)}　${types[next.kind].name}`:'年度内の次回収集はありません。'}</p>`)
+ +(msg?`<p class="caution">${msg}</p>`:'')+`<p>${wd(date)===0?'日曜は直接搬入も休みです。':''}<a href="#bring">直接搬入・予約の案内</a></p>`;
+ $('dayDialog').showModal();
+}
+document.addEventListener('click',e=>{
+ const day=e.target.closest('[data-date]');
+ if(day){showDay(day.dataset.date);return}
+ const dialog=e.target.closest('dialog');
+ if(dialog&&(e.target.closest('.close')||e.target.closest('a')))dialog.close();
+ const a=e.target.closest('a[href^="#"]');
+ if(a){
+  const target=$(a.hash.slice(1));if(target?.tagName==='DETAILS')target.open=true;
+  if(target===$('dictionary'))$('query').focus({preventScroll:true});
+  if(target===$('top')){e.preventDefault();history.replaceState(null,'',location.href.split('#')[0]);window.scrollTo(0,0)}
+ }
+});
+$('options').innerHTML=keys.map(k=>`<label class="${k}"><input type="checkbox" value="${k}" checked>${icon(types[k].icon)}${types[k].name}</label>`).join('');
+const selected=()=>[...$('options').querySelectorAll('input:checked')].map(el=>el.value);
+function exportCount(){
+ const choices=selected(),n=events.filter(e=>choices.includes(e.kind)).length;
+ $('download').disabled=!n;
+ $('download').innerHTML=n?`${icon('save')}${n}件をダウンロード（.ics）`:'区分を選択してください';
+}
+$('exportOpen').onclick=()=>{exportCount();$('exportDialog').showModal()};
+$('options').onchange=exportCount;
+$('download').onclick=()=>{
+ const choices=selected();if(!choices.length)return;
+ const content=makeICS(choices,$('alarm').value);
+ const url=URL.createObjectURL(new Blob([content],{type:'text/calendar;charset=utf-8'}));
+ const a=document.createElement('a');a.href=url;
+ a.download=choices.length===4&&$('alarm').value==='eve'?'saga_gomi_A_2026.ics':'saga_gomi_A_2026_custom.ics';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+};
+
+$('total').textContent=items.length+'品目収録';
+fillChips('categories',groups,category);
+$('categories').onclick=e=>{
+ const k=e.target.closest('button')?.dataset.key;if(!k)return;
+ category=k;limit=12;markChip('categories',k);search();
+};
+const phones=s=>s.replace(/\b0\d{1,3}-\d{1,4}-\d{4}\b/g,n=>`<a href="tel:${n}">${n}</a>`);
+function search(){
+ const q=norm($('query').value);
+ const result=[];
+ for(const item of items){
+  if(category!=='all'&&category!==item.group)continue;
+  const [name]=item.fields;
+  const score=!q?0:name===q?5:item.fields.includes(q)?4:name.startsWith(q)?3:item.fields.some(s=>s.includes(q))?2:item.tag.includes(q)?1:0;
+  if(!q||score)result.push({item,score});
+ }
+ result.sort((a,b)=>b.score-a.score);
+ $('erase').hidden=!$('query').value;
+ $('hit').textContent=`${result.length}件${result.length>limit?'（'+limit+'件を表示）':''}`;
+ $('more').hidden=result.length<=limit;
+ $('clear').hidden=!q&&category==='all';
+ $('results').innerHTML=result.slice(0,limit).map(({item:i})=>{
+  const s=following[i.kind];
+  return `<article>
+    <span class="kind ${i.kind||i.group}">${i.label}</span>
+    <h3>${i.name}</h3><strong>${i.bag}</strong>
+    ${i.price?'<small class="bagPrice">'+i.price+'</small>':''}
+    <p>${phones(i.note)}</p>
+    <div>${s?`<button class="link" data-date="${s}">${icon('cal','sm')}次回 ${short(s)}</button>`:i.kind?'<small>年度内の予定なし</small>':''}
+    <a href="#${i.guide}">詳しく ${icon('right','sm')}</a></div>
+  </article>`;
+ }).join('')||'<p class="noResult">見つかりませんでした。短い品名で検索するか、絞り込みを解除してください。分別の相談は佐賀市清掃工場 <a href="tel:0952-30-2430">0952-30-2430</a> へ。</p>';
+}
+$('query').oninput=()=>{limit=12;search()};
+$('erase').onclick=()=>{$('query').value='';$('query').focus();limit=12;search()};
+$('clear').onclick=()=>{category='all';markChip('categories','all');$('erase').click()};
+$('more').onclick=()=>{limit+=24;search()};
+const areas=[
+ '勧興:かんこう 循誘:じゅんゆう 神野:こうの 金立:きんりゅう 久保泉:くぼいずみ 新栄:しんえい',
+ '本庄:ほんじょう 鍋島:なべしま 開成:かいせい 川副:かわそえ 東与賀:ひがしよか',
+ '日新:にっしん 赤松:あかまつ 兵庫:ひょうご 高木瀬:たかきせ',
+ '西与賀:にしよか 嘉瀬:かせ 巨勢:こせ 北川副:きたかわそえ 蓮池:はすいけ 若楠:わかくす 諸富:もろどみ 大和:やまと 富士:ふじ 三瀬:みつせ 久保田:くぼた'
+].map(row=>row.split(' ').map(pair=>pair.split(':')));
+function districts(){
+ const q=norm($('area').value).replace(/^佐賀市/,'').replace(/(地区|校区|町|村)$/,'');
+ const exact=areas.flat().some(a=>a.includes(q));
+ $('district').innerHTML=areas.map((list,i)=>{
+  const hits=list.filter(pair=>pair.some(a=>exact?a===q:a.includes(q)));
+  if(!hits.length)return '';
+  const s=secondDay($('areaMonth').value,i+1);
+  return `<div><b>${fmt(s)} <small>2回目の${week[i+1]}曜日</small></b>${hits.map(a=>a[0]).join('・')}</div>`;
+ }).join('')||'該当する地区がありません。校区名の一部でお試しください。';
+}
+$('area').oninput=districts;$('areaMonth').onchange=districts;
+const quizSteps=[
+ '対象外の3種類を除き、プラスチック素材100%ですか？',
+ '油や食品くずなどの汚れがなく、大きさは30cm以内ですか？',
+ '拠点回収へ。各校区公民館・エコプラザなどの回収箱に入れてください。',
+ '一般のプラスチック製品なら燃えるごみ指定袋へ。袋に入らなければ粗大ごみです。電池・金属・医療用品などは混ぜずに分別してください。'
+];
+function quiz(step){
+ $('quiz').innerHTML=`<strong>${step<2?(step+1)+' / 2　':''}${quizSteps[step]}</strong><div class="tools">
+ ${step<2?`<button data-step="${step+1}" class="primary">はい</button><button data-step="3">いいえ</button>`:''}
+ ${step?'<button class="link" data-step="0">やり直す</button>':''}</div>`;
+}
+$('quiz').onclick=e=>{if(e.target.dataset.step)quiz(+e.target.dataset.step)};
+function price(){
+ const type=$('loadType').value,input=$('weight'),n=input.valueAsNumber;
+ $('weightLabel').hidden=type==='free';
+ $('unit').textContent=type==='animal'?'頭数（体）':'重量（kg）';
+ const valid=n>0&&n<=Number.MAX_SAFE_INTEGER/400&&(type!=='animal'||Number.isInteger(n));
+ const amount=type==='free'?0:type==='animal'?n*400:fee(n);
+ $('cost').textContent=type==='free'?'無料（0円）':valid?amount.toLocaleString('ja-JP')+'円':
+ type==='animal'?'頭数を整数で入力':input.value?'正の重量を入力':'重量を入力';
+}
+$('weight').oninput=price;
+$('loadType').onchange=()=>{
+ const animal=$('loadType').value==='animal';
+ $('weight').value=animal?'1':'';
+ $('weight').step=animal?'1':'any';$('weight').placeholder=animal?'例：1':'例：75';
+ price();
+};
+function trackSection(){
+ const sections=[...document.querySelectorAll('main>section')];
+ const bottom=window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-3;
+ const here=bottom?'guide':sections.filter(s=>s.getBoundingClientRect().top<=130).pop()?.id||'top';
+ document.querySelectorAll('nav a').forEach(a=>{
+  if(a.hash==='#'+here)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');
+ });
+}
+quiz(0);price();changeDate(real);
+window.addEventListener('scroll',trackSection,{passive:true});
+const landing=$(location.hash.slice(1));
+if(landing?.tagName==='DETAILS'){landing.open=true;landing.scrollIntoView()}
+trackSection();
+</script>
+</body>
+</html>
